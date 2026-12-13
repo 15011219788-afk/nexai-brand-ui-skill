@@ -13,7 +13,9 @@
 
 [在线规范](https://brand.nexai.link/mascot.html) · [选图与使用规则](references/06-mascot.md) · [完整资产包](https://brand.nexai.link/downloads/xiaonai-v2.9.zip)
 
-![小奈的九个动作](assets/mascot/overview.webp)
+[九个平面 SVG](assets/mascot/flat-svg) · [同名 4K 透明 PNG](assets/mascot/flat-poses-png) · [下载平面动作包](https://brand.nexai.link/downloads/xiaonai-flat-v2.9.zip)
+
+![小奈的九个动作，3D 与平面版同号对应](assets/mascot/pose-pairs.webp)
 
 ## 最快用法：复制这段话发给你的 Agent
 
@@ -58,13 +60,14 @@ mkdir -p .claude/skills && cp -r nexai-brand-ui-skill .claude/skills/naishi-bran
 | `assets/color/`、`assets/tokens/` | 色板与设计 token（CSS / JSON；默认与 `tokens-v1.3.2.*` 相同，另归档 `tokens-v1.2.*`） |
 | `assets/theme/` | Astryx 主题包 `nexai-theme-nexai-1.3.2.tgz` |
 | `assets/android/` | 安卓颜色资源 zip（values / values-night） |
-| `assets/mascot/` | 小奈标准形象、头像与三视图、9 个 3D 动作、31 个 SVG、24 枚表情、8 张海报预览 |
+| `assets/mascot/` | 小奈标准形象、头像与三视图、9 对 3D 与平面动作、29 个 SVG、24 枚表情、8 张海报预览 |
 | `assets/photo/`、`assets/social/` | 图片处理与社媒模板 |
 
 为保持仓库轻量，PPT 模板、PDF 手册、2400w 大图、480 高清动态表情和微信投稿包不放在仓库里，请到 https://brand.nexai.link/downloads.html 下载。
 
 ## 版本
 
+- v2.1（2026-12-14）平面小奈九个动作与 3D 版同号。左袖统一使用淡紫十二格标，提供 SVG 和 4K 透明 PNG。
 - v2.1（2026-12-13）更新小奈 IP v2.9，05 为侧耳倾听，06 为抱心鼓励。保留 v1.3.2 语义 Token 与主题包。
 
 - v1.3.2（2026-11-12）：危险/强调按钮统一为珊瑚橙 #FF604A 配墨黑字（5.06:1）；悬停 #FA5B46（4.79:1）、按下 #F75742（4.60:1）。组件库并入品牌规范网站 https://brand.nexai.link/components.html。白底品牌大字（≥48px）可用独立定值 #E5503A（3.79:1），不是色阶档。

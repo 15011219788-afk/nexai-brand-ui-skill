@@ -74,7 +74,8 @@ description: 奈势AI（NexAI）品牌规范执行包。凡是为奈势AI / NexA
 
 - 开始前阅读 [小奈使用规范](references/06-mascot.md)。线上入口 https://brand.nexai.link/mascot.html 。图库共 113 项。
 - 3D 主造型是眨眼比耶、怀抱银色平板的小奈。保留三阶珊瑚橙角、白色圆鬃、上翘短尾、紫色卫衣、仅左袖淡紫 12 方块标和完整单蹄。不得镜像、拉伸、重画、换色、裁角、加耳机或悬浮四角星。
-- 3D 动作 00 主造型、01 编程、02 灵感、03 白板、04 分享、05 侧耳倾听、06 抱心鼓励、07 预审、08 庆祝。先按场景选官方 PNG。平面 SVG 独立编号。头像直接用 avatar/，不裁全身图。
+- 3D 与平面动作同号。00 主造型、01 编程、02 灵感、03 白板、04 分享、05 侧耳倾听、06 抱心鼓励、07 预审、08 庆祝。3D 用 `poses/` 的官方 PNG。头像直接用 `avatar/`，不裁全身图。
+- 平面版使用 `assets/mascot/flat-svg/xiaonai-v2.9-*.svg` 或 `flat-poses-png/` 下同名 4096 像素透明 PNG。等比完整放置。左袖标为统一的十二格图形 `#B9A8FF`，图层 `left-sleeve-badge`。不镜像、不二次描摹、不另贴标。三视图、头像及表情沿用 v2.6。
 - 文字、小奈和 Logo 各自留出空间。与文字间距至少一个图形标高，与 Logo 间距至少 2X，小奈高度至少为 Logo 的 3 倍。紫色或珊瑚橙底用独立白色或雾紫卡片承托。
 - 产品内称「小奈同学」。用平实的伙伴语气给出下一步，关键操作先确认。不得暗示认证或收益担保。严肃场景不用表情包。
 
@@ -114,7 +115,7 @@ description: 奈势AI（NexAI）品牌规范执行包。凡是为奈势AI / NexA
 - `references/03-color.md` 色值、比例、对比度、印刷参考值（含 v1.3.2 语义色与按钮规则）
 - `references/04-typography.md` MiSans 与授权、字号层级、排版（网页标题字重 600）
 - `references/05-graphics.md` 停用的像素辅助图形、图标、摄影、AI 生成图
-- `references/06-mascot.md` 小奈形象、圆形头像、24 表情、9 个 3D 动作、8 张海报、不压文字、组合
+- `references/06-mascot.md` 小奈形象、圆形头像、24 表情、9 对 3D 和平面动作、8 张海报、不压文字、组合
 - `references/07-digital-product.md` 网站 / App / 小程序、设计 token、深色模式、组件库
 - `references/08-social-media.md` 头像、尺寸、模板、视频、语气
 - `references/09-ppt.md` 母版版式与制作规则
@@ -132,8 +133,8 @@ description: 奈势AI（NexAI）品牌规范执行包。凡是为奈势AI / NexA
 
 - `assets/logo/svg/`：`nexai-logo-horizontal-{color,reverse,white,black}.svg`、`nexai-logo-vertical-*.svg`、`nexai-mark-{color,white,black}.svg`
 - `assets/logo/png/`：同上 PNG（600/1200w，图形标 256/512w；2400w / 1024w 大图在官网下载页的素材包里）
-- `assets/mascot/` 包含标准图、avatar/ 头像、turnaround/ 三视图、poses/ 9 个 4096 像素 3D 透明 PNG、flat-svg/ 31 个 SVG、expressions/ 与 expressions-flat/ 各 12 枚带字和无字表情、posters/ 8 张海报预览。animated/ 仅为历史资料。
-- 需要 1254 像素修订图、平面 4K PNG 和海报源文件时，下载 https://brand.nexai.link/downloads/xiaonai-v2.9.zip 。
+- `assets/mascot/` 包含标准图、avatar/ 头像、turnaround/ 三视图、poses/ 9 个 4096 像素 3D 透明 PNG、flat-svg/ 29 个 SVG、flat-poses-png/ 9 个平面 4K 透明 PNG、expressions/ 与 expressions-flat/ 各 12 枚带字和无字表情、posters/ 8 张海报预览。animated/ 仅为历史资料。
+- 需要 3D 修订图和海报源文件时，下载 https://brand.nexai.link/downloads/xiaonai-v2.9.zip 。
 
 - `assets/tokens/tokens.css`、`tokens.json`：当前规范（v1.3.2）；同目录另有 `tokens-v1.3.2.*` 与归档 `tokens-v1.2.*`
 - `assets/theme/nexai-theme-nexai-1.3.2.tgz`：Astryx 主题包（`pnpm add ./nexai-theme-nexai-1.3.2.tgz`）
