@@ -1,13 +1,19 @@
-# 奈势AI 品牌规范 Skill（v1.3.2）
+# 奈势AI 品牌规范 Skill（v2.1 · 小奈 IP v2.9）
 
 > NexAI (奈势AI) brand guidelines packaged as an Agent Skill — colours, semantic tokens, dark mode, MiSans type, logo, mascot 小奈 and do/don't rules for any AI agent doing design work.
 
-把《奈势AI 品牌规范 v1.3.2》压缩成 AI Agent 可直接执行的规则 + 官方素材。让 Cursor、Claude Code 或任意 Agent 做海报、PPT、社媒图、网页 / 产品界面、文案时，自动遵守奈势的色彩、语义 token、深色模式、字体、Logo、小奈与禁用规则，并在交付前按清单自检。
+把《奈势AI 品牌规范 v2.1》压缩成 AI Agent 可直接执行的规则 + 官方素材。让 Cursor、Claude Code 或任意 Agent 做海报、PPT、社媒图、网页 / 产品界面、文案时，自动遵守奈势的色彩、语义 token、深色模式、字体、Logo、小奈与禁用规则，并在交付前按清单自检。
 
 - 可视化规范官网：**https://brand.nexai.link**
 - 组件库（排在「应用规范」后）：**https://brand.nexai.link/components.html**
 - 大文件下载（Token、Astryx 主题包、安卓颜色、PPT 模板、PDF 手册、完整素材包、表情包、微信表情投稿包）：https://brand.nexai.link/downloads.html
 - Skill 入口（raw）：https://raw.githubusercontent.com/15011219788-afk/nexai-brand-ui-skill/main/SKILL.md
+
+## 小奈 IP v2.9
+
+[在线规范](https://brand.nexai.link/mascot.html) · [选图与使用规则](references/06-mascot.md) · [完整资产包](https://brand.nexai.link/downloads/xiaonai-v2.9.zip)
+
+![小奈的九个动作](assets/mascot/overview.webp)
 
 ## 最快用法：复制这段话发给你的 Agent
 
@@ -52,12 +58,14 @@ mkdir -p .claude/skills && cp -r nexai-brand-ui-skill .claude/skills/naishi-bran
 | `assets/color/`、`assets/tokens/` | 色板与设计 token（CSS / JSON；默认与 `tokens-v1.3.2.*` 相同，另归档 `tokens-v1.2.*`） |
 | `assets/theme/` | Astryx 主题包 `nexai-theme-nexai-1.3.2.tgz` |
 | `assets/android/` | 安卓颜色资源 zip（values / values-night） |
-| `assets/mascot/` | 小奈标准形象、圆形头像、12 枚表情、12 枚动态表情 GIF、8 个动作 |
+| `assets/mascot/` | 小奈标准形象、头像与三视图、9 个 3D 动作、31 个 SVG、24 枚表情、8 张海报预览 |
 | `assets/photo/`、`assets/social/` | 图片处理与社媒模板 |
 
 为保持仓库轻量，PPT 模板、PDF 手册、2400w 大图、480 高清动态表情和微信投稿包不放在仓库里，请到 https://brand.nexai.link/downloads.html 下载。
 
 ## 版本
+
+- v2.1（2026-12-13）更新小奈 IP v2.9，05 为侧耳倾听，06 为抱心鼓励。保留 v1.3.2 语义 Token 与主题包。
 
 - v1.3.2（2026-11-12）：危险/强调按钮统一为珊瑚橙 #FF604A 配墨黑字（5.06:1）；悬停 #FA5B46（4.79:1）、按下 #F75742（4.60:1）。组件库并入品牌规范网站 https://brand.nexai.link/components.html。白底品牌大字（≥48px）可用独立定值 #E5503A（3.79:1），不是色阶档。
 - v1.3.1（2026-11-12）：深色错误 Toast 底改为 #B42318，配 #F6F6F8 字（6.09:1）；深色 error 强填充 #E8705F 配墨黑（4.98:1）；深色错误文字和图标用 #F78676。

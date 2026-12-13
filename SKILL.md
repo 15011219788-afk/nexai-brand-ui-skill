@@ -3,9 +3,9 @@ name: naishi-brand
 description: 奈势AI（NexAI）品牌规范执行包。凡是为奈势AI / NexAI 做任何设计、文案或制作——网站、App、小程序、社交媒体与自媒体（X、小红书、公众号、视频号、抖音、B站、LinkedIn）、PPT、名片海报画册等对外物料、活动物料（背景板、易拉宝、展台、胸牌、礼品）、办公环境标识——在动手前使用本 Skill，并在交付前按清单自检。
 ---
 
-# 奈势AI 品牌规范（naishi-brand）
+# 奈势AI 品牌规范（naishi-brand · v2.1 / 小奈 IP v2.9）
 
-本 Skill 把《奈势AI 品牌规范 v1.3.2》（品牌规范官网 https://brand.nexai.link + 组件库 https://brand.nexai.link/components.html）压缩成可执行规则。色彩与 Logo 以品牌视觉板 SVG 原文件为唯一来源（用户确认）；界面色值、深色模式与组件以 `tokens.json`（v1.3.2）为唯一数据源。目标不是让每件作品长得一样，而是让每件作品一眼就是奈势AI：**开放（Open）· 伙伴（Partner）· 创造（Create）**。
+本 Skill 把《奈势AI 品牌规范 v2.1》（品牌规范官网 https://brand.nexai.link + 组件库 https://brand.nexai.link/components.html）压缩成可执行规则。色彩与 Logo 以品牌视觉板 SVG 原文件为唯一来源（用户确认）；界面色值、深色模式与组件以 `tokens.json`（v1.3.2）为唯一数据源。目标不是让每件作品长得一样，而是让每件作品一眼就是奈势AI：**开放（Open）· 伙伴（Partner）· 创造（Create）**。
 
 ## 0. 固定信息（原文照用，不改写）
 
@@ -68,17 +68,15 @@ description: 奈势AI（NexAI）品牌规范执行包。凡是为奈势AI / NexA
 
 ### 辅助图形（v1.2：像素方块停用）
 - 像素方块 L 形 / 台阶形辅助图形、菱形网格（像素场）底纹**全部停用**，不出现在任何新物料中。
-- 像素元素只存在于 Logo 图形标与小奈犄角、袖标、口袋图案中；装饰用留白、纯色块、大标题、小奈。
+- 像素元素只存在于 Logo 图形标与小奈犄角、左袖标中；装饰用留白、纯色块、大标题、小奈。
 
-### 小奈
-- 只用官方文件（`assets/mascot/`）：标准形象 `xiaonai-standard@*`、圆形头像 `avatar/`、12 枚表情 `expressions/`、12 枚动态表情 `animated/`（GIF）、8 个动作 `poses/`。
-- **圆形头像**：小奈居中、完整头部（犄角、双耳、下巴都在圆内）；只用 `avatar/xiaonai-avatar-circle-*` 或方形版交平台裁圆，不自己裁全身图。
-- **小奈不压文字，文字不压小奈**：文字区与小奈区分开（左右分栏 / 上下分区 / 独立卡片），间距 ≥ 1 个图形标高。
-- 表情贴纸配字在小奈下方；要换配字用 `expressions/no-text/`，把字排在小奈外。严肃场景不发表情。
-- 保留像素犄角、袖口像素 Logo、口袋像素图案、紫色卫衣、紫色眼睛；不拉伸、不改色、不镜像、不去色、不切掉犄角/头部、不放在奈势紫底或复杂照片上。
-- 不出现在认证结论、证书、薪资数据旁边暗示担保；不代言合作方。
-- 与 Logo 组合：间距 ≥ 2X，小奈高度 ≥ Logo 高度 3 倍；小奈单独出现时画面中仍需有"奈势AI"。
-- 表情与动作为 v1.2 延展设计稿，大规模商用前由品牌组验收；需要库里没有的新动作时停下来问。
+### 小奈 IP v2.9
+
+- 开始前阅读 [小奈使用规范](references/06-mascot.md)。线上入口 https://brand.nexai.link/mascot.html 。图库共 113 项。
+- 3D 主造型是眨眼比耶、怀抱银色平板的小奈。保留三阶珊瑚橙角、白色圆鬃、上翘短尾、紫色卫衣、仅左袖淡紫 12 方块标和完整单蹄。不得镜像、拉伸、重画、换色、裁角、加耳机或悬浮四角星。
+- 3D 动作 00 主造型、01 编程、02 灵感、03 白板、04 分享、05 侧耳倾听、06 抱心鼓励、07 预审、08 庆祝。先按场景选官方 PNG。平面 SVG 独立编号。头像直接用 avatar/，不裁全身图。
+- 文字、小奈和 Logo 各自留出空间。与文字间距至少一个图形标高，与 Logo 间距至少 2X，小奈高度至少为 Logo 的 3 倍。紫色或珊瑚橙底用独立白色或雾紫卡片承托。
+- 产品内称「小奈同学」。用平实的伙伴语气给出下一步，关键操作先确认。不得暗示认证或收益担保。严肃场景不用表情包。
 
 ### 文案与可信边界
 - 禁止：空泛口号（重塑未来/颠覆）、保证就业或薪资、"国际标准认证"、学位等价、把 AI 预审写成认证、把链接写成原创证明、假数据与假合作方。
@@ -92,7 +90,7 @@ description: 奈势AI（NexAI）品牌规范执行包。凡是为奈势AI / NexA
 □ 引用 `tokens.css` 语义层 `--nx-color-*`，无硬编码近似色 □ 每区一个紫色主按钮 44px，悬停 #5F4AD4、按下 #5743B7 □ 破坏性/强调按钮用珊瑚橙配墨黑，不用白字 □ 白底大字不用 #FF604A（≥48px 品牌大字才用 #E5503A） □ 卡片用 1px 边框不用常规阴影 □ 网页标题字重 600 □ MiSans 字体栈 □ 深色模式（`data-theme` + 系统偏好）已检查 □ Phosphor 图标 □ 1440 / 中屏 / 390 均检查、无横向溢出 □ 小程序避让胶囊 □ App 图标只用图形标 □ 证据等级与人工复核表述正确
 
 **社交媒体 / 自媒体 / 视频** → `references/08-social-media.md`
-□ 尺寸与安全区符合平台 □ Logo 左上、标题 ≤ 16 字 □ 小奈与文字分区、互不遮挡 □ 无像素方块 / 菱形底纹 □ 圆形头像用 v1.2 版 □ 底部官网 □ 字幕 MiSans、避开底部 UI 区 □ 片尾：竖版 Logo + 口号 + nexai.link □ 话题 ≤ 5、emoji ≤ 3 □ 远看标题可用字重 700
+□ 尺寸与安全区符合平台 □ Logo 左上、标题 ≤ 16 字 □ 小奈与文字分区、互不遮挡 □ 无像素方块 / 菱形底纹 □ 头像用当前官方文件 □ 底部官网 □ 字幕 MiSans、避开底部 UI 区 □ 片尾：竖版 Logo + 口号 + nexai.link □ 话题 ≤ 5、emoji ≤ 3 □ 远看标题可用字重 700
 
 **PPT** → `references/09-ppt.md`
 □ 使用 PPT 模板 v1.2（https://brand.nexai.link/downloads.html 下载 `奈势AI-PPT模板-v1.2.pptx`）示例版式、主题字体 MiSans □ 标题写结论 □ 每页一个结构、≤ 3 要点 □ 封面/结尾的口号、使命、官网未改 □ 对外发 PDF
@@ -116,7 +114,7 @@ description: 奈势AI（NexAI）品牌规范执行包。凡是为奈势AI / NexA
 - `references/03-color.md` 色值、比例、对比度、印刷参考值（含 v1.3.2 语义色与按钮规则）
 - `references/04-typography.md` MiSans 与授权、字号层级、排版（网页标题字重 600）
 - `references/05-graphics.md` 停用的像素辅助图形、图标、摄影、AI 生成图
-- `references/06-mascot.md` 小奈形象、圆形头像、12 表情、8 动作、不压文字、组合
+- `references/06-mascot.md` 小奈形象、圆形头像、24 表情、9 个 3D 动作、8 张海报、不压文字、组合
 - `references/07-digital-product.md` 网站 / App / 小程序、设计 token、深色模式、组件库
 - `references/08-social-media.md` 头像、尺寸、模板、视频、语气
 - `references/09-ppt.md` 母版版式与制作规则
@@ -134,11 +132,9 @@ description: 奈势AI（NexAI）品牌规范执行包。凡是为奈势AI / NexA
 
 - `assets/logo/svg/`：`nexai-logo-horizontal-{color,reverse,white,black}.svg`、`nexai-logo-vertical-*.svg`、`nexai-mark-{color,white,black}.svg`
 - `assets/logo/png/`：同上 PNG（600/1200w，图形标 256/512w；2400w / 1024w 大图在官网下载页的素材包里）
-- `assets/mascot/`：`xiaonai-standard@{500,1000}h.{png,webp}`
-- `assets/mascot/avatar/`：圆形头像（雾紫 / 白，400 / 1024）、方形头像
-- `assets/mascot/expressions/`：`sticker/`（12 枚带字贴纸 512×600）、`no-text/`（无字版 512×512）
-- `assets/mascot/animated/`：12 枚动态表情 `NN-<名>.gif`（240×240 透明 GIF、带字、循环，单个 ≤ 300KB，可直接用于聊天 / 社群 / 网页）；无字版、480 高清版和微信表情投稿包见官网下载页
-- `assets/mascot/poses/`：8 个延展动作（768×1024 透明 PNG）
+- `assets/mascot/` 包含标准图、avatar/ 头像、turnaround/ 三视图、poses/ 9 个 4096 像素 3D 透明 PNG、flat-svg/ 31 个 SVG、expressions/ 与 expressions-flat/ 各 12 枚带字和无字表情、posters/ 8 张海报预览。animated/ 仅为历史资料。
+- 需要 1254 像素修订图、平面 4K PNG 和海报源文件时，下载 https://brand.nexai.link/downloads/xiaonai-v2.9.zip 。
+
 - `assets/tokens/tokens.css`、`tokens.json`：当前规范（v1.3.2）；同目录另有 `tokens-v1.3.2.*` 与归档 `tokens-v1.2.*`
 - `assets/theme/nexai-theme-nexai-1.3.2.tgz`：Astryx 主题包（`pnpm add ./nexai-theme-nexai-1.3.2.tgz`）
 - `assets/android/nexai-android-colors-v1.3.2.zip`：安卓 `values` / `values-night` 颜色资源
