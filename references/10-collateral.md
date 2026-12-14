@@ -1,11 +1,11 @@
 # 10 对外宣传物料 · v3.0
 
-Logo 放左上或居中，保留官网 nexai.link，使命与口号按 [品牌基础](01-foundation.md) 原文使用。人员、职务、企业邮箱与联系方式按真实资料填写，不补造缺失内容。
+常规纸品的 Logo 放左上或居中，海报竖版放右上、横版放左上，保留网址，使命与口号按 [品牌基础](01-foundation.md) 原文使用。人员、职务、企业邮箱与联系方式按真实资料填写，不补造缺失内容。
 
 ## 版式建议
 
 - 名片[正面](https://brand.nexai.link/assets/brand-v3/studio/index.html#card-front)用白底彩色横版 Logo，姓名和职位优先。其余区域排电话、邮箱和官网。[背面](https://brand.nexai.link/assets/brand-v3/studio/index.html#card-back)可用夜紫底反白 Logo、口号和官网。若选择深紫底，用全白 Logo。
-- 宣传单页以一个明确结论开头，背面保留三个要点与一个行动入口。海报按 Logo、标题、说明、角色、官网分区。[品牌主视觉](https://brand.nexai.link/assets/brand-v3/studio/index.html#signature)用夜紫底和五道横向色带。新增色彩角色与相对厚度为建议，按 [图形延展](05-graphics.md) 执行。
+- 宣传单页以一个明确结论开头，背面放步骤与行动入口。海报参考[标准四款](https://brand.nexai.link/applications.html#signature)，先选横竖构图，再选夜紫或雾紫。文字可改的场景使用[通用模板](https://brand.nexai.link/assets/brand-v3/studio/index.html#listen)。
 - 小奈用当前九个动作原件。介绍品牌用 00 眨眼比耶，工作坊用 03 白板，作品分享用 04 纸飞机。插图与周边优先展示 3D 小奈。工艺需要矢量文件时，再选同编号平面原件。印前检查完整轮廓与道具，保留原稿头身比。
 
 ## 印刷规格建议

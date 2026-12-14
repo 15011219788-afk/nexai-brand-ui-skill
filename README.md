@@ -30,3 +30,7 @@
 [预览 24 款动图](https://brand.nexai.link/mascot.html#stickers) · [全套下载](https://brand.nexai.link/downloads/xiaonai-motion-v3.zip)
 
 ![小奈 3D 动态表情](assets/mascot/motion-preview.gif)
+
+## 标准主视觉与海报
+
+[横竖四款原件](https://brand.nexai.link/downloads/nexai-posters-signature.zip) · [通用海报](https://brand.nexai.link/downloads/nexai-posters-campaign.zip) · [小奈系列](https://brand.nexai.link/downloads/nexai-posters-ip.zip)

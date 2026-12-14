@@ -20,11 +20,11 @@
 | 视频号、抖音 | 200 × 200 起 | 封面优先检查 3∶4 安全区。竖屏 1080 × 1920，横屏 1920 × 1080 | [竖屏封面](https://brand.nexai.link/assets/brand-v3/studio/index.html#story)、`vertical-cover-1080x1920.html` |
 | B站 | 200 × 200 起 | 1920 × 1080，右下角避开时长标签 | `bilibili-cover-1920x1080.html` |
 | LinkedIn | 400 × 400 | 公司 1128 × 191，个人 1584 × 396。帖子 1200 × 627 或 1080 × 1080 | `linkedin-banner-1128x191.html` |
-| 小程序 | 用官方图形标 | 分享卡 1000 × 800，左上放反白横版标 | [小程序分享卡](https://brand.nexai.link/assets/brand-v3/studio/index.html#mini) |
+| 小程序 | 用官方图形标 | 分享卡 1000 × 800，左上放适配底色的横版标 | [小程序分享卡](https://brand.nexai.link/assets/brand-v3/studio/index.html#mini) |
 
 ## 封面与视频
 
-单张只讲一件事。Logo 优先放左上，主标题不超过 16 字，分 2–3 行。小奈独立放在右侧或下方，避开文字、平台操作区和裁切边界。底部保留官网。新增用色方案为建议，夜紫底配渐变图形与白字，深紫或奈势紫底配全白标，白、雾紫和浅灰底配彩色标。点缀只突出一处。
+一张封面说明一个主题。海报竖版 Logo 放右上，横版放左上。中文左对齐，控制一至两行，网址紧跟标题。小奈保留完整表情，避开文字与平台操作区。链接目标保持 https://nexai.link 。
 
 - 片头可用夜紫底横版反白标，控制在两秒内，或直接以标题开场。
 - [片尾定帧](https://brand.nexai.link/assets/brand-v3/studio/index.html#outro)保留 2–3 秒，放官方 Logo、口号「一起热爱，一起成长！」与官网。另可选 `video-endcard-1920x1080.html`。
