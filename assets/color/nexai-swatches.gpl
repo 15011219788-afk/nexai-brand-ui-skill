@@ -1,15 +1,26 @@
 GIMP Palette
-Name: NexAI 奈势AI v1.2
-Columns: 5
-# 来源：品牌视觉板 SVG 原文件
-104  87 231	奈势紫 NexAI Purple #6857E7
- 60  35 124	深紫 Deep Purple #3C237C
-187 187 254	薰衣草紫 Lavender #BBBBFE
-241 240 253	雾紫 Mist #F1F0FD
-255  96  74	珊瑚橙 Coral #FF604A
- 38  38  38	墨黑 Ink #262626
-110 110 115	中灰 Gray #6E6E73
+Name: NexAI 奈势AI 2026-12-14
+Columns: 4
+# 奈势AI-logo.svg   12 色与辅助色
+# 01 紫色系
+237 233 255	雾紫 Mist #EDE9FF
+186 169 255	薰衣草紫 Lavender #BAA9FF
+ 44  27  69	深紫 Deep Purple #2C1B45
+ 21   7  44	夜紫 Midnight #15072C
+# 02 中性色
 246 246 248	浅灰 Surface #F6F6F8
+200 200 204	银灰 Silver Gray #C8C8CC
+110 110 115	中灰 Gray #6E6E73
+ 38  38  38	墨黑 Ink #262626
+# 03 彩色系
+255  96  74	珊瑚橙 Coral #FF604A
+ 77 191 255	天蓝 Sky #4DBFFF
+ 77 255 115	鲜绿 Lime #4DFF73
+104  87 231	奈势紫 NexAI Purple #6857E7
+# 04 基础白
 255 255 255	白 White #FFFFFF
-116  23 255	Logo 渐变紫（25% 处起） #7417FF
-254 103   2	Logo 渐变橙 #FE6702
+# 05 标志深底示例
+ 21   2  38	标志深底示例 Logo Backdrop #150226
+# 06 标志渐变专用
+116  23 255	标志渐变紫 Logo 20% #7417FF
+254 103   2	标志渐变橙 Logo 100% #FE6702

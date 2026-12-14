@@ -1,108 +1,87 @@
 [
   {
-    "name": "奈势紫 NexAI Purple",
-    "hex": "#6857E7",
+    "name": "雾紫 Mist",
+    "hex": "#EDE9FF",
     "rgb": [
-      104,
-      87,
-      231
+      237,
+      233,
+      255
     ],
     "cmyk_reference": [
-      55,
-      62,
+      7,
+      9,
       0,
-      9
-    ]
-  },
-  {
-    "name": "深紫 Deep Purple",
-    "hex": "#3C237C",
-    "rgb": [
-      60,
-      35,
-      124
+      0
     ],
-    "cmyk_reference": [
-      52,
-      72,
-      0,
-      51
-    ]
+    "token": "--nx-mist",
+    "group": "01 紫色系",
+    "in_palette": true,
+    "column": 1,
+    "row": 1,
+    "source_class": "st15"
   },
   {
     "name": "薰衣草紫 Lavender",
-    "hex": "#BBBBFE",
+    "hex": "#BAA9FF",
     "rgb": [
-      187,
-      187,
-      254
+      186,
+      169,
+      255
     ],
     "cmyk_reference": [
-      26,
-      26,
+      27,
+      34,
       0,
       0
-    ]
+    ],
+    "token": "--nx-lavender",
+    "group": "01 紫色系",
+    "in_palette": true,
+    "column": 1,
+    "row": 2,
+    "source_class": "st14"
   },
   {
-    "name": "雾紫 Mist",
-    "hex": "#F1F0FD",
+    "name": "深紫 Deep Purple",
+    "hex": "#2C1B45",
     "rgb": [
-      241,
-      240,
-      253
+      44,
+      27,
+      69
     ],
     "cmyk_reference": [
-      5,
-      5,
+      36,
+      61,
       0,
-      1
-    ]
+      73
+    ],
+    "token": "--nx-purple-deep",
+    "group": "01 紫色系",
+    "in_palette": true,
+    "column": 1,
+    "row": 3,
+    "source_class": "st4"
   },
   {
-    "name": "珊瑚橙 Coral",
-    "hex": "#FF604A",
+    "name": "夜紫 Midnight",
+    "hex": "#15072C",
     "rgb": [
-      255,
-      96,
-      74
+      21,
+      7,
+      44
     ],
     "cmyk_reference": [
+      52,
+      84,
       0,
-      62,
-      71,
-      0
-    ]
-  },
-  {
-    "name": "墨黑 Ink",
-    "hex": "#262626",
-    "rgb": [
-      38,
-      38,
-      38
+      83
     ],
-    "cmyk_reference": [
-      0,
-      0,
-      0,
-      85
-    ]
-  },
-  {
-    "name": "中灰 Gray",
-    "hex": "#6E6E73",
-    "rgb": [
-      110,
-      110,
-      115
-    ],
-    "cmyk_reference": [
-      4,
-      4,
-      0,
-      55
-    ]
+    "token": "--nx-midnight",
+    "group": "01 紫色系",
+    "in_palette": true,
+    "column": 1,
+    "row": 4,
+    "source_class": "st6"
   },
   {
     "name": "浅灰 Surface",
@@ -117,7 +96,160 @@
       1,
       0,
       3
-    ]
+    ],
+    "token": "--nx-surface",
+    "group": "02 中性色",
+    "in_palette": true,
+    "column": 2,
+    "row": 1,
+    "source_class": "st13"
+  },
+  {
+    "name": "银灰 Silver Gray",
+    "hex": "#C8C8CC",
+    "rgb": [
+      200,
+      200,
+      204
+    ],
+    "cmyk_reference": [
+      2,
+      2,
+      0,
+      20
+    ],
+    "token": "--nx-gray-light",
+    "group": "02 中性色",
+    "in_palette": true,
+    "column": 2,
+    "row": 2,
+    "source_class": "st17"
+  },
+  {
+    "name": "中灰 Gray",
+    "hex": "#6E6E73",
+    "rgb": [
+      110,
+      110,
+      115
+    ],
+    "cmyk_reference": [
+      4,
+      4,
+      0,
+      55
+    ],
+    "token": "--nx-gray",
+    "group": "02 中性色",
+    "in_palette": true,
+    "column": 2,
+    "row": 3,
+    "source_class": "st3"
+  },
+  {
+    "name": "墨黑 Ink",
+    "hex": "#262626",
+    "rgb": [
+      38,
+      38,
+      38
+    ],
+    "cmyk_reference": [
+      0,
+      0,
+      0,
+      85
+    ],
+    "token": "--nx-ink",
+    "group": "02 中性色",
+    "in_palette": true,
+    "column": 2,
+    "row": 4,
+    "source_class": "st12"
+  },
+  {
+    "name": "珊瑚橙 Coral",
+    "hex": "#FF604A",
+    "rgb": [
+      255,
+      96,
+      74
+    ],
+    "cmyk_reference": [
+      0,
+      62,
+      71,
+      0
+    ],
+    "token": "--nx-coral",
+    "group": "03 彩色系",
+    "in_palette": true,
+    "column": 3,
+    "row": 1,
+    "source_class": "st7"
+  },
+  {
+    "name": "天蓝 Sky",
+    "hex": "#4DBFFF",
+    "rgb": [
+      77,
+      191,
+      255
+    ],
+    "cmyk_reference": [
+      70,
+      25,
+      0,
+      0
+    ],
+    "token": "--nx-sky",
+    "group": "03 彩色系",
+    "in_palette": true,
+    "column": 3,
+    "row": 2,
+    "source_class": "st20"
+  },
+  {
+    "name": "鲜绿 Lime",
+    "hex": "#4DFF73",
+    "rgb": [
+      77,
+      255,
+      115
+    ],
+    "cmyk_reference": [
+      70,
+      0,
+      55,
+      0
+    ],
+    "token": "--nx-lime",
+    "group": "03 彩色系",
+    "in_palette": true,
+    "column": 3,
+    "row": 3,
+    "source_class": "st9"
+  },
+  {
+    "name": "奈势紫 NexAI Purple",
+    "hex": "#6857E7",
+    "rgb": [
+      104,
+      87,
+      231
+    ],
+    "cmyk_reference": [
+      55,
+      62,
+      0,
+      9
+    ],
+    "token": "--nx-purple",
+    "group": "03 彩色系",
+    "in_palette": true,
+    "column": 3,
+    "row": 4,
+    "source_class": "st18"
   },
   {
     "name": "白 White",
@@ -132,10 +264,31 @@
       0,
       0,
       0
-    ]
+    ],
+    "token": "--nx-white",
+    "group": "04 基础白",
+    "in_palette": false
   },
   {
-    "name": "Logo 渐变紫（25% 处起）",
+    "name": "标志深底示例 Logo Backdrop",
+    "hex": "#150226",
+    "rgb": [
+      21,
+      2,
+      38
+    ],
+    "cmyk_reference": [
+      45,
+      95,
+      0,
+      85
+    ],
+    "token": "--nx-logo-backdrop",
+    "group": "05 标志深底示例",
+    "in_palette": false
+  },
+  {
+    "name": "标志渐变紫 Logo 20%",
     "hex": "#7417FF",
     "rgb": [
       116,
@@ -147,10 +300,14 @@
       91,
       0,
       0
-    ]
+    ],
+    "token": "--nx-logo-gradient-start",
+    "group": "06 标志渐变专用",
+    "in_palette": false,
+    "offset": 0.2
   },
   {
-    "name": "Logo 渐变橙",
+    "name": "标志渐变橙 Logo 100%",
     "hex": "#FE6702",
     "rgb": [
       254,
@@ -162,6 +319,10 @@
       59,
       99,
       0
-    ]
+    ],
+    "token": "--nx-logo-gradient-end",
+    "group": "06 标志渐变专用",
+    "in_palette": false,
+    "offset": 1.0
   }
 ]

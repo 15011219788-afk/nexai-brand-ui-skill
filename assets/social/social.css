@@ -1,19 +1,33 @@
 @import url("../tokens/tokens.css");
+/* 奈势AI 传播模板。按 HTML 的 size 原尺寸导出。给 body 添加 guides 类可临时查看安全区，noguide 强制隐藏。 */
+:root{
+  color-scheme:light;
+  --night:var(--nx-midnight,#15072C);--deep:var(--nx-purple-deep,#2C1B45);--purple:var(--nx-purple,#6857E7);--lavender:var(--nx-lavender,#BAA9FF);--mist:var(--nx-mist,#EDE9FF);
+  --coral:var(--nx-coral,#FF604A);--sky:var(--nx-sky,#4DBFFF);--lime:var(--nx-lime,#4DFF73);--gray:var(--nx-gray,#6E6E73);--ink:var(--nx-ink,#262626);
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:var(--w);height:var(--h);overflow:hidden}
-body{font-family:MiSans,'PingFang SC','Microsoft YaHei',sans-serif;color:var(--nx-ink);-webkit-font-smoothing:antialiased;position:relative}
-.dark{background:var(--nx-dark-navy);color:#fff}
-.soft{background:var(--nx-purple-tint)}
-.surface{background:var(--nx-surface)}
-.abs{position:absolute}
-.tag{display:inline-flex;align-items:center;gap:.4em;padding:.35em .8em;border-radius:999px;background:var(--nx-purple-soft);color:var(--nx-purple);font-weight:700}
-.dark .tag{background:rgba(255,255,255,.1);color:#BBBBFE}
-.h{font-weight:700;letter-spacing:-.03em;line-height:1.12}
-.muted{color:var(--nx-muted)} .dark .muted{color:rgba(255,255,255,.68)}
-.purple{color:var(--nx-purple)} .orange{color:var(--nx-orange)}
-.url{font-weight:600;letter-spacing:.01em}
-.guide{position:absolute;border:2px dashed rgba(255,96,74,.9);pointer-events:none}
-.guide span{position:absolute;top:6px;left:8px;font:600 18px/1 MiSans,sans-serif;color:#FF604A;background:#fff;padding:3px 6px;border-radius:4px}
-body.noguide .guide{display:none}
-
-/* v1.2：小奈与文字分区排版，不叠压；不使用像素方块与菱形底纹 */
+body{isolation:isolate;position:relative;background:#fff;font-family:MiSans,'PingFang SC','Microsoft YaHei',sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.32}
+body.dark{color:white;background:var(--night)}
+body.soft{color:var(--deep);background:var(--mist)}
+body.surface{background:#F6F6F8}
+img{display:block;object-fit:contain}
+.abs,.txt,.logo,.mascot,.stamp,.band,.ground,.guide{position:absolute}
+.mascot{height:auto;aspect-ratio:1/1}
+.txt,.h{font-weight:600;letter-spacing:-.02em;white-space:nowrap}
+.h{font-weight:700;line-height:1.17;letter-spacing:-.045em}
+.note{font-weight:500;line-height:1.48}
+.url,.tag{font-weight:600;letter-spacing:.015em}
+.muted{color:var(--gray)}.dark .muted{color:var(--lavender)}
+.purple{color:var(--purple)}.orange{color:var(--coral)}.mist{color:var(--mist)}.sky{color:var(--sky)}.lime{color:var(--lime)}
+.ground,.band{z-index:-1}
+.band{display:grid;grid-template-rows:42fr 15fr 15fr 12fr 16fr;background:var(--deep)}
+.band i:nth-child(1){background:var(--deep)}
+.band i:nth-child(2){background:var(--purple)}
+.band i:nth-child(3){background:var(--lavender)}
+.band i:nth-child(4){background:var(--mist)}
+.band i:nth-child(5){background:var(--coral)}
+.guide{display:none;border:2px dashed var(--coral);pointer-events:none;z-index:5}
+.guide span{position:absolute;top:6px;left:8px;font:600 18px/1.4 MiSans,sans-serif;color:var(--deep);background:white;padding:4px 6px}
+body.guides .guide{display:block}body.noguide .guide{display:none}
+@media print{.guide{display:none!important}}

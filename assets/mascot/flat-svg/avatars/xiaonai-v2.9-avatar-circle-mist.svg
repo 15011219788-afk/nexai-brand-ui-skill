@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" preserveAspectRatio="xMidYMid meet">
 <title>奈势AI · 小奈 | 平面小奈 · 圆形 · 雾紫</title>
 <defs><clipPath id="crop-xn-circle-mist"><circle cx="512" cy="512" r="507"/></clipPath></defs>
-<g fill="#F1F0FD"><circle cx="512" cy="512" r="507"/></g>
+<g fill="#EDE9FF"><circle cx="512" cy="512" r="507"/></g>
 <g clip-path="url(#crop-xn-circle-mist)"><g transform="translate(512 51.2) scale(1.02400000) translate(-629.20 -67)">
 <g id="original-geometry" transform="scale(2.2)"><g transform="translate(1.24 1.04) scale(.99686 .99809)" fill="#fff" stroke="#1D191E" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round">
 <g id="tail"><path d="M327 437Q350 425 379 410C413 386 442 426 414 451Q389 476 342 453Z"/></g>

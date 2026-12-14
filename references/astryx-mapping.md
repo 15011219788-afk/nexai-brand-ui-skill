@@ -1,4 +1,4 @@
-# 奈势AI v1.3 ⇄ Astryx 核心 token 映射
+# 奈势AI v1.4.0 ⇄ Astryx 核心 token 映射
 
 由 `scripts/emit.mjs` 从 `tokens.json` 生成。Astryx 版本：meta/astryx@4705e676（2026-11-12 clone）；核心 token 清单取自 `packages/core/src/theme/tokens.stylex.ts`（共 211 个，不含 syntax / data 两个领域层）。
 
@@ -19,69 +19,69 @@
 | Astryx token | 奈势 token | 浅色 | 深色 |
 |---|---|---|---|
 | `--color-accent` | `--nx-color-accent` | #6857E7 (nx-purple) | #6857E7 (nx-purple) |
-| `--color-accent-muted` | `--nx-color-accent-muted` | #F1F0FD (nx-mist) | #3C237C (nx-purple-deep) |
+| `--color-accent-muted` | `--nx-color-accent-muted` | #EDE9FF (nx-mist) | #2C1B45 (nx-purple-deep) |
 | `--color-background-blue` | ❌ 对不上 | — | — |
 | `--color-background-body` | `--nx-color-background-body` | #F6F6F8 (nx-surface) | #262626 (nx-ink) |
 | `--color-background-card` | `--nx-color-background-card` | #FFFFFF (nx-white) | #313030 (nx-neutral-dk-20) |
 | `--color-background-cyan` | ❌ 对不上 | — | — |
-| `--color-background-error-inverted` | `--nx-color-background-error-inverted` | #B42318 (nx-danger) | #DD6858 (nx-error-dk-60) |
-| `--color-background-gray` | `--nx-color-background-gray` | #E8E8EB (nx-neutral-90) | #3D3C3C (nx-neutral-dk-25) |
+| `--color-background-error-inverted` | `--nx-color-background-error-inverted` | #B42318 (nx-danger) | #B42318 (nx-danger) |
+| `--color-background-gray` | `--nx-color-background-gray` | #E7E7EA (nx-neutral-90) | #3D3C3C (nx-neutral-dk-25) |
 | `--color-background-green` | ❌ 对不上 | — | — |
 | `--color-background-inverted` | `--nx-color-background-inverted` | #262626 (nx-ink) | #F6F6F8 (nx-surface) |
 | `--color-background-muted` | `--nx-color-background-muted` | #F6F6F8 (nx-surface) | #1B1B1B (nx-neutral-dk-10) |
 | `--color-background-orange` | ❌ 对不上 | — | — |
 | `--color-background-pink` | ❌ 对不上 | — | — |
 | `--color-background-popover` | `--nx-color-background-popover` | #FFFFFF (nx-white) | #3D3C3C (nx-neutral-dk-25) |
-| `--color-background-purple` | `--nx-color-background-purple` | #F1F0FD (nx-mist) | #3C237C (nx-purple-deep) |
+| `--color-background-purple` | `--nx-color-background-purple` | #EDE9FF (nx-mist) | #2C1B45 (nx-purple-deep) |
 | `--color-background-red` | ❌ 对不上 | — | — |
 | `--color-background-surface` | `--nx-color-background-surface` | #FFFFFF (nx-white) | #262626 (nx-ink) |
 | `--color-background-teal` | ❌ 对不上 | — | — |
 | `--color-background-yellow` | ❌ 对不上 | — | — |
-| `--color-border` | `--nx-color-border` | #E8E8EB (nx-neutral-90) | rgba(246, 246, 248, 0.10) |
+| `--color-border` | `--nx-color-border` | #E7E7EA (nx-neutral-90) | rgba(246, 246, 248, 0.10) |
 | `--color-border-blue` | ❌ 对不上 | — | — |
 | `--color-border-cyan` | ❌ 对不上 | — | — |
-| `--color-border-emphasized` | `--nx-color-border-emphasized` | #87878C (nx-neutral-55) | #949499 (nx-neutral-dk-60) |
+| `--color-border-emphasized` | `--nx-color-border-emphasized` | #87878C (nx-neutral-55) | #939398 (nx-neutral-dk-60) |
 | `--color-border-error` | `--nx-color-border-error` | #B42318 (nx-danger) | #FF9989 (nx-error-dk-75) |
-| `--color-border-gray` | `--nx-color-border-gray` | #CCCCCF (nx-neutral-80) | #575457 (nx-neutral-dk-35) |
+| `--color-border-gray` | `--nx-color-border-gray` | #C8C8CC (nx-neutral-80) | #575457 (nx-neutral-dk-35) |
 | `--color-border-green` | ❌ 对不上 | — | — |
-| `--color-border-info` | `--nx-color-border-info` | #6857E7 (nx-purple) | #BBBBFE (nx-lavender) |
+| `--color-border-info` | `--nx-color-border-info` | #6857E7 (nx-purple) | #BAA9FF (nx-lavender) |
 | `--color-border-orange` | ❌ 对不上 | — | — |
 | `--color-border-pink` | ❌ 对不上 | — | — |
-| `--color-border-purple` | `--nx-color-border-purple` | #BBBBFE (nx-lavender) | #5743B7 (nx-purple-35) |
+| `--color-border-purple` | `--nx-color-border-purple` | #BAA9FF (nx-lavender) | #5743B7 (nx-purple-35) |
 | `--color-border-red` | ❌ 对不上 | — | — |
 | `--color-border-success` | `--nx-color-border-success` | #08755F (nx-success) | #84C9B4 (nx-success-dk-75) |
 | `--color-border-teal` | ❌ 对不上 | — | — |
 | `--color-border-warning` | `--nx-color-border-warning` | #A15204 (nx-warning-40) | #F4A468 (nx-warning-dk-75) |
 | `--color-border-yellow` | ❌ 对不上 | — | — |
-| `--color-error` | `--nx-color-error` | #B42318 (nx-danger) | #F78676 (nx-error-dk-70) |
+| `--color-error` | `--nx-color-error` | #B42318 (nx-danger) | #E8705F |
 | `--color-error-muted` | `--nx-color-error-muted` | #FFECE8 (nx-error-95) | #4B3330 |
-| `--color-icon-accent` | `--nx-color-icon-accent` | #6857E7 (nx-purple) | #BBBBFE (nx-lavender) |
+| `--color-icon-accent` | `--nx-color-icon-accent` | #6857E7 (nx-purple) | #BAA9FF (nx-lavender) |
 | `--color-icon-blue` | ❌ 对不上 | — | — |
 | `--color-icon-cyan` | ❌ 对不上 | — | — |
-| `--color-icon-disabled` | `--nx-color-icon-disabled` | #A2A2A7 (nx-neutral-65) | #7B7B7F (nx-neutral-dk-50) |
-| `--color-icon-error` | `--nx-color-icon-error` | #B42318 (nx-danger) | #FF9989 (nx-error-dk-75) |
-| `--color-icon-gray` | `--nx-color-icon-gray` | #6E6E73 (nx-gray) | #BDBDC1 (nx-neutral-dk-75) |
+| `--color-icon-disabled` | `--nx-color-icon-disabled` | #A0A0A5 (nx-neutral-65) | #7B7B7F (nx-neutral-dk-50) |
+| `--color-icon-error` | `--nx-color-icon-error` | #B42318 (nx-danger) | #F78676 (nx-error-dk-70) |
+| `--color-icon-gray` | `--nx-color-icon-gray` | #6E6E73 (nx-gray) | #BABABE (nx-neutral-dk-75) |
 | `--color-icon-green` | ❌ 对不上 | — | — |
-| `--color-icon-info` | `--nx-color-icon-info` | #6857E7 (nx-purple) | #BBBBFE (nx-lavender) |
+| `--color-icon-info` | `--nx-color-icon-info` | #6857E7 (nx-purple) | #BAA9FF (nx-lavender) |
 | `--color-icon-orange` | ❌ 对不上 | — | — |
 | `--color-icon-pink` | ❌ 对不上 | — | — |
 | `--color-icon-primary` | `--nx-color-icon-primary` | #262626 (nx-ink) | #F6F6F8 (nx-surface) |
-| `--color-icon-purple` | `--nx-color-icon-purple` | #6857E7 (nx-purple) | #BBBBFE (nx-lavender) |
+| `--color-icon-purple` | `--nx-color-icon-purple` | #6857E7 (nx-purple) | #BAA9FF (nx-lavender) |
 | `--color-icon-red` | ❌ 对不上 | — | — |
-| `--color-icon-secondary` | `--nx-color-icon-secondary` | #6E6E73 (nx-gray) | #BDBDC1 (nx-neutral-dk-75) |
+| `--color-icon-secondary` | `--nx-color-icon-secondary` | #6E6E73 (nx-gray) | #BABABE (nx-neutral-dk-75) |
 | `--color-icon-success` | `--nx-color-icon-success` | #08755F (nx-success) | #84C9B4 (nx-success-dk-75) |
 | `--color-icon-teal` | ❌ 对不上 | — | — |
 | `--color-icon-warning` | `--nx-color-icon-warning` | #A15204 (nx-warning-40) | #F4A468 (nx-warning-dk-75) |
 | `--color-icon-yellow` | ❌ 对不上 | — | — |
 | `--color-info` | `--nx-color-info` | #6857E7 (nx-purple) | #6857E7 (nx-purple) |
-| `--color-info-muted` | `--nx-color-info-muted` | #F1F0FD (nx-mist) | #3C237C (nx-purple-deep) |
+| `--color-info-muted` | `--nx-color-info-muted` | #EDE9FF (nx-mist) | #2C1B45 (nx-purple-deep) |
 | `--color-neutral` | `--nx-color-neutral` | rgba(38, 38, 38, 0.06) | rgba(246, 246, 248, 0.12) |
 | `--color-on-accent` | `--nx-color-on-accent` | #FFFFFF (nx-white) | #FFFFFF (nx-white) |
 | `--color-on-dark` | `--nx-color-on-dark` | #FFFFFF (nx-white) | #FFFFFF (nx-white) |
 | `--color-on-error` | `--nx-color-on-error` | #FFFFFF (nx-white) | #262626 (nx-ink) |
 | `--color-on-error-muted` | `--nx-color-on-error-muted` | #8F0201 (nx-error-30) | #FFAFA2 (nx-error-dk-80) |
 | `--color-on-info` | `--nx-color-on-info` | #FFFFFF (nx-white) | #FFFFFF (nx-white) |
-| `--color-on-info-muted` | `--nx-color-on-info-muted` | #3C237C (nx-purple-deep) | #BBBBFE (nx-lavender) |
+| `--color-on-info-muted` | `--nx-color-on-info-muted` | #2C1B45 (nx-purple-deep) | #BAA9FF (nx-lavender) |
 | `--color-on-light` | `--nx-color-on-light` | #262626 (nx-ink) | #262626 (nx-ink) |
 | `--color-on-success` | `--nx-color-on-success` | #FFFFFF (nx-white) | #262626 (nx-ink) |
 | `--color-on-success-muted` | `--nx-color-on-success-muted` | #035846 (nx-success-30) | #99D5C3 (nx-success-dk-80) |
@@ -90,30 +90,30 @@
 | `--color-overlay` | `--nx-color-overlay` | rgba(38, 38, 38, 0.40) | rgba(0, 0, 0, 0.56) |
 | `--color-overlay-hover` | `--nx-color-overlay-hover` | rgba(38, 38, 38, 0.05) | rgba(246, 246, 248, 0.06) |
 | `--color-overlay-pressed` | `--nx-color-overlay-pressed` | rgba(38, 38, 38, 0.09) | rgba(246, 246, 248, 0.10) |
-| `--color-shadow` | `--nx-color-shadow` | rgba(60, 35, 124, 0.10) | rgba(0, 0, 0, 0.30) |
-| `--color-skeleton` | `--nx-color-skeleton` | #E8E8EB (nx-neutral-90) | #3D3C3C (nx-neutral-dk-25) |
+| `--color-shadow` | `--nx-color-shadow` | rgba(44, 27, 69, 0.10) | rgba(0, 0, 0, 0.30) |
+| `--color-skeleton` | `--nx-color-skeleton` | #E7E7EA (nx-neutral-90) | #3D3C3C (nx-neutral-dk-25) |
 | `--color-success` | `--nx-color-success` | #08755F (nx-success) | #6EBDA6 (nx-success-dk-70) |
 | `--color-success-muted` | `--nx-color-success-muted` | #D5FBEE (nx-success-95) | #2C3F3A |
-| `--color-text-accent` | `--nx-color-text-accent` | #6857E7 (nx-purple) | #BBBBFE (nx-lavender) |
+| `--color-text-accent` | `--nx-color-text-accent` | #6857E7 (nx-purple) | #BAA9FF (nx-lavender) |
 | `--color-text-blue` | ❌ 对不上 | — | — |
 | `--color-text-cyan` | ❌ 对不上 | — | — |
-| `--color-text-disabled` | `--nx-color-text-disabled` | #A2A2A7 (nx-neutral-65) | #7B7B7F (nx-neutral-dk-50) |
-| `--color-text-error` | `--nx-color-text-error` | #B42318 (nx-danger) | #FF9989 (nx-error-dk-75) |
-| `--color-text-gray` | `--nx-color-text-gray` | #6E6E73 (nx-gray) | #BDBDC1 (nx-neutral-dk-75) |
+| `--color-text-disabled` | `--nx-color-text-disabled` | #A0A0A5 (nx-neutral-65) | #7B7B7F (nx-neutral-dk-50) |
+| `--color-text-error` | `--nx-color-text-error` | #B42318 (nx-danger) | #F78676 (nx-error-dk-70) |
+| `--color-text-gray` | `--nx-color-text-gray` | #636166 (nx-neutral-40) | #BABABE (nx-neutral-dk-75) |
 | `--color-text-green` | ❌ 对不上 | — | — |
-| `--color-text-info` | `--nx-color-text-info` | #6857E7 (nx-purple) | #BBBBFE (nx-lavender) |
+| `--color-text-info` | `--nx-color-text-info` | #6857E7 (nx-purple) | #BAA9FF (nx-lavender) |
 | `--color-text-orange` | ❌ 对不上 | — | — |
 | `--color-text-pink` | ❌ 对不上 | — | — |
 | `--color-text-primary` | `--nx-color-text-primary` | #262626 (nx-ink) | #F6F6F8 (nx-surface) |
-| `--color-text-purple` | `--nx-color-text-purple` | #6857E7 (nx-purple) | #BBBBFE (nx-lavender) |
+| `--color-text-purple` | `--nx-color-text-purple` | #2C1B45 (nx-purple-deep) | #BAA9FF (nx-lavender) |
 | `--color-text-red` | ❌ 对不上 | — | — |
-| `--color-text-secondary` | `--nx-color-text-secondary` | #6E6E73 (nx-gray) | #BDBDC1 (nx-neutral-dk-75) |
+| `--color-text-secondary` | `--nx-color-text-secondary` | #6E6E73 (nx-gray) | #BABABE (nx-neutral-dk-75) |
 | `--color-text-success` | `--nx-color-text-success` | #08755F (nx-success) | #84C9B4 (nx-success-dk-75) |
 | `--color-text-teal` | ❌ 对不上 | — | — |
 | `--color-text-warning` | `--nx-color-text-warning` | #A15204 (nx-warning-40) | #F4A468 (nx-warning-dk-75) |
 | `--color-text-yellow` | ❌ 对不上 | — | — |
 | `--color-tint-hover` | `--nx-color-tint-hover` | #262626 (nx-ink) | #F6F6F8 (nx-surface) |
-| `--color-track` | `--nx-color-track` | #E8E8EB (nx-neutral-90) | #3D3C3C (nx-neutral-dk-25) |
+| `--color-track` | `--nx-color-track` | #E7E7EA (nx-neutral-90) | #3D3C3C (nx-neutral-dk-25) |
 | `--color-warning` | `--nx-color-warning` | #B45F06 (nx-warning) | #E89454 (nx-warning-dk-70) |
 | `--color-warning-muted` | `--nx-color-warning-muted` | #FFEDE1 (nx-warning-95) | #483628 |
 
@@ -200,14 +200,14 @@
 
 | Astryx token | 奈势 token | 浅色 | 深色 |
 |---|---|---|---|
-| `--shadow-high` | `--nx-shadow-high` | 0 4px 8px rgba(38, 38, 38, 0.05), 0 16px 40px rgba(60, 35… | 0 4px 8px rgba(0, 0, 0, 0.45), 0 16px 40px rgba(0, 0, 0, … |
+| `--shadow-high` | `--nx-shadow-high` | 0 4px 8px rgba(38, 38, 38, 0.05), 0 16px 40px rgba(44, 27… | 0 4px 8px rgba(0, 0, 0, 0.45), 0 16px 40px rgba(0, 0, 0, … |
 | `--shadow-inset-error` | `--nx-shadow-inset-error` | inset 0 0 0 2px rgba(180, 35, 24, 0.30) | inset 0 0 0 2px rgba(247, 134, 118, 0.30) |
 | `--shadow-inset-hover` | `--nx-shadow-inset-hover` | inset 0 0 0 2px rgba(38, 38, 38, 0.15) | inset 0 0 0 2px rgba(246, 246, 248, 0.20) |
-| `--shadow-inset-selected` | `--nx-shadow-inset-selected` | inset 0 0 0 2px rgba(104, 87, 231, 0.50) | inset 0 0 0 2px rgba(187, 187, 254, 0.50) |
+| `--shadow-inset-selected` | `--nx-shadow-inset-selected` | inset 0 0 0 2px rgba(104, 87, 231, 0.50) | inset 0 0 0 2px rgba(186, 169, 255, 0.50) |
 | `--shadow-inset-success` | `--nx-shadow-inset-success` | inset 0 0 0 2px rgba(8, 117, 95, 0.30) | inset 0 0 0 2px rgba(110, 189, 166, 0.30) |
 | `--shadow-inset-warning` | `--nx-shadow-inset-warning` | inset 0 0 0 2px rgba(180, 95, 6, 0.30) | inset 0 0 0 2px rgba(244, 164, 104, 0.30) |
-| `--shadow-low` | `--nx-shadow-low` | 0 1px 2px rgba(38, 38, 38, 0.04), 0 2px 8px rgba(60, 35, … | 0 1px 2px rgba(0, 0, 0, 0.30), 0 2px 8px rgba(0, 0, 0, 0.… |
-| `--shadow-med` | `--nx-shadow-med` | 0 2px 4px rgba(38, 38, 38, 0.04), 0 8px 20px rgba(60, 35,… | 0 2px 4px rgba(0, 0, 0, 0.35), 0 8px 20px rgba(0, 0, 0, 0… |
+| `--shadow-low` | `--nx-shadow-low` | 0 1px 2px rgba(38, 38, 38, 0.04), 0 2px 8px rgba(44, 27, … | 0 1px 2px rgba(0, 0, 0, 0.30), 0 2px 8px rgba(0, 0, 0, 0.… |
+| `--shadow-med` | `--nx-shadow-med` | 0 2px 4px rgba(38, 38, 38, 0.04), 0 8px 20px rgba(44, 27,… | 0 2px 4px rgba(0, 0, 0, 0.35), 0 8px 20px rgba(0, 0, 0, 0… |
 
 ### 控件高度（3/3）
 
@@ -288,58 +288,62 @@
 
 | Astryx token | 原因与处理 |
 |---|---|
-| `--color-background-blue` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-background-cyan` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-background-green` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-background-orange` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-background-pink` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-background-red` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-background-teal` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-background-yellow` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-border-blue` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-border-cyan` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-border-green` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-border-orange` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-border-pink` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-border-red` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-border-teal` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-border-yellow` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-icon-blue` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-icon-cyan` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-icon-green` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-icon-orange` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-icon-pink` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-icon-red` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-icon-teal` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-icon-yellow` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-text-blue` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-text-cyan` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-text-green` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-text-orange` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-text-pink` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-text-red` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-text-teal` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
-| `--color-text-yellow` | 奈势规范只有紫/灰两族分类色，未定义多色分类色（图表/标签多色）。主题包先继承 Astryx 默认值，或由 Xiangjun 决定是否新增图表色。 |
+| `--color-background-blue` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-background-cyan` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-background-green` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-background-orange` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-background-pink` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-background-red` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-background-teal` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-background-yellow` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-border-blue` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-border-cyan` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-border-green` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-border-orange` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-border-pink` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-border-red` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-border-teal` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-border-yellow` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-icon-blue` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-icon-cyan` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-icon-green` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-icon-orange` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-icon-pink` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-icon-red` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-icon-teal` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-icon-yellow` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-text-blue` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-text-cyan` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-text-green` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-text-orange` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-text-pink` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-text-red` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-text-teal` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
+| `--color-text-yellow` | 产品界面保留 Astryx 默认分类色。品牌延展用天蓝和鲜绿不映射到产品语义。 |
 
 ## 3. 奈势本地 token（Astryx 没有，主题包放进 localTokens 或组件覆盖）
 
 | 奈势 token | 浅色 | 深色 | 用途 |
 |---|---|---|---|
-| `--nx-color-background-brand` | #F1F0FD | #3C237C | 品牌浅底面板（雾紫；深色下为深紫） |
-| `--nx-color-background-emphasized` | #3C237C | #3C237C | 深紫强调色块：封面、Hero、数据大字块 |
-| `--nx-color-on-emphasized-secondary` | #BBBBFE | #BBBBFE | 深紫色块上的副标题/强调字 |
+| `--nx-color-background-brand` | #EDE9FF | #2C1B45 | 品牌浅底面板。深色模式为深紫。 |
+| `--nx-color-background-emphasized` | #2C1B45 | #2C1B45 | 深紫强调色块：封面、Hero、数据大字块 |
+| `--nx-color-on-emphasized-secondary` | #BAA9FF | #BAA9FF | 深紫色块上的副标题/强调字 |
 | `--nx-color-text-highlight` | #FF604A | #FF604A | 珊瑚橙字：浅色下仅装饰（<3:1），深色下可作大字；每版一处 |
-| `--nx-color-border-accent` | #6857E7 | #BBBBFE | 选中描边；深色下的纯图形选中态 |
-| `--nx-color-on-accent-muted` | #3C237C | #BBBBFE | 选中底上的文字 |
+| `--nx-color-border-accent` | #6857E7 | #BAA9FF | 选中描边；深色下的纯图形选中态 |
+| `--nx-color-on-accent-muted` | #2C1B45 | #BAA9FF | 选中底上的文字 |
 | `--nx-color-accent-hover` | #5F4AD4 | #5F4AD4 | 主行动悬停（Astryx 用 overlay 叠加实现，见映射表） |
-| `--nx-color-accent-pressed` | #5743B7 | #5742B8 | 主行动按下 |
-| `--nx-color-accent-muted-hover` | #E0DFFD | #462D8F | 浅底悬停 |
+| `--nx-color-accent-pressed` | #5743B7 | #5743B7 | 主行动按下 |
+| `--nx-color-accent-muted-hover` | #DCD5FF | #392766 | 浅底悬停 |
 | `--nx-color-highlight` | #FF604A | #FF604A | 珊瑚橙填充：截止、限时、增长；每版一处 |
-| `--nx-color-on-highlight` | #262626 | #262626 | 珊瑚橙上的文字：必须墨黑（白字仅 2.99:1） |
+| `--nx-color-on-highlight` | #262626 | #262626 | 珊瑚橙上的文字：必须墨黑（白字仅 2.98:1） |
 | `--nx-color-highlight-pressed` | #EF4F3B | #ED523C |  |
+| `--nx-color-button-danger` | #FF604A | #FF604A | 破坏性/强调按钮填充：奈势标准珊瑚橙 #FF604A。白字仅 2.98:1，必须配墨黑字（5.06:1）。不改全局 --color-error，以免影响 Toast 与状态色。浅色与深色相同。 |
+| `--nx-color-on-button-danger` | #262626 | #262626 | 危险按钮上的文字与图标：品牌墨黑 #262626。浅色与深色均 5.06:1。 |
+| `--nx-color-button-danger-hover` | #FA5B46 | #FA5B46 | 破坏性按钮悬停色 #FA5B46，与墨黑字对比度 4.79:1。 |
+| `--nx-color-button-danger-pressed` | #F75742 | #F75742 | 危险按钮按下：沿珊瑚色阶 60→55 再深到 #F75742，配墨黑 4.60:1。浅色与深色相同。 |
 | `--nx-color-highlight-muted` | #FFECE8 | #4D302C | 珊瑚橙浅底提示条 |
 | `--nx-color-on-highlight-muted` | #262626 | #F6F6F8 | 珊瑚浅底上的文字（配珊瑚圆点） |
-| `--nx-color-tint-brand-hover` | rgba(104, 87, 231, 0.08) | rgba(187, 187, 254, 0.10) | 品牌色悬停叠加（列表项、幽灵按钮） |
+| `--nx-color-tint-brand-hover` | rgba(104, 87, 231, 0.08) | rgba(186, 169, 255, 0.10) | 品牌色悬停叠加（列表项、幽灵按钮） |
 | `--nx-text-display-1-tracking` | -0.02em | 同浅色 | 字距（奈势本地；Astryx 无此 token） |
 | `--nx-text-display-2-tracking` | -0.015em | 同浅色 | 字距（奈势本地；Astryx 无此 token） |
 | `--nx-text-display-3-tracking` | -0.01em | 同浅色 | 字距（奈势本地；Astryx 无此 token） |
@@ -371,9 +375,9 @@
 
 ## 4. 语义差异（名字对上了，但用法与 Astryx 默认不同，开发写主题包时注意）
 
-- `--color-accent` 深色模式仍是 #6857E7（Astryx 默认深色会提亮）。白字 5.11:1 没问题，但它在深色底上只有 2.96:1，纯图形选中态请在组件覆盖里改用 `--nx-color-border-accent`（薰衣草）。
+- `--color-accent` 深色模式仍是 #6857E7（Astryx 默认深色会提亮）。白字 5.11:1 没问题，但它在深色底上只有 2.95:1，纯图形选中态请在组件覆盖里改用 `--nx-color-border-accent`（薰衣草）。
 - 主按钮悬停/按下：Astryx 用 `--color-overlay-hover/pressed` 叠在填充上；奈势定了实色 `accent-hover`（purple-40）/`accent-pressed`（purple-35），主题包里在 `components.button['variant:primary'][':hover']` 覆盖 backgroundColor。
-- `--color-accent-muted`：Astryx 是半透明蓝，奈势是实色雾紫 #F1F0FD / 深紫 #3C237C。
+- `--color-accent-muted`：Astryx 是半透明蓝，奈势是实色雾紫 #EDE9FF / 深紫 #2C1B45。
 - `--color-info` 系列：Astryx 要求信息态独立于 accent；奈势是单色相品牌，信息态复用奈势紫，靠图标区分。这是对 Astryx INV11「Info 不默认指向 accent」的有意偏离。
 - `--color-error` 与珊瑚橙色相接近（浅底 error-95 与 coral-95 都是 #FFECE8）：错误态必须带图标和文字，珊瑚橙不用于任何状态。
 - `--color-border-emphasized` 按 Astryx 约定 ≥3:1，用于控件边界；装饰性分隔线用 `--color-border`。

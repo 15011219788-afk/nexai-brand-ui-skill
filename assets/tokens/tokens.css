@@ -1,66 +1,71 @@
-/* 奈势AI / NexAI 设计令牌 v1.3.2 · 2026-11-12 · https://nexai.link */
+/* 奈势AI / NexAI 设计令牌 v1.4.0 · 2026-12-14 · https://nexai.link */
 /* 由 scripts/emit.mjs 从 tokens.json 生成，请勿手改。三层：原始色 --nx-* → 色阶 --nx-<色系>-<stop> → 语义 --nx-color-*（组件只用语义层） */
 /* Astryx 对齐：--nx-X 去掉 nx- 即 Astryx 的 --X。深色：<html data-theme="dark">，或未设 data-theme="light" 时跟随系统 */
 :root {
   color-scheme: light;
-  /* ── 1. 原始品牌色（v1.2 原值） ── */
-  --nx-purple: #6857E7; /* 奈势紫 · 主色 */
-  --nx-purple-deep: #3C237C; /* 深紫 */
-  --nx-lavender: #BBBBFE; /* 薰衣草紫 */
-  --nx-mist: #F1F0FD; /* 雾紫 */
-  --nx-coral: #FF604A; /* 珊瑚橙 · 唯一强调色，每版一处 */
-  --nx-ink: #262626; /* 墨黑 */
-  --nx-gray: #6E6E73; /* 中灰 */
+  /* ── 1. 12 色品牌色板、基础白与功能色 ── */
+  --nx-mist: #EDE9FF; /* 雾紫 */
+  --nx-lavender: #BAA9FF; /* 薰衣草紫 */
+  --nx-purple-deep: #2C1B45; /* 深紫 */
+  --nx-midnight: #15072C; /* 夜紫 */
   --nx-surface: #F6F6F8; /* 浅灰 */
+  --nx-gray-light: #C8C8CC; /* 银灰 */
+  --nx-gray: #6E6E73; /* 中灰 */
+  --nx-ink: #262626; /* 墨黑 */
+  --nx-coral: #FF604A; /* 珊瑚橙 · 重点提示 */
+  --nx-sky: #4DBFFF; /* 天蓝 · 延展点缀 */
+  --nx-lime: #4DFF73; /* 鲜绿 · 延展点缀 */
+  --nx-purple: #6857E7; /* 奈势紫 · 主色 */
   --nx-white: #FFFFFF; /* 白 */
   --nx-success: #08755F; /* 成功绿（仅产品界面状态） */
   --nx-warning: #B45F06; /* 警示（仅产品界面状态） */
   --nx-danger: #B42318; /* 危险红（仅产品界面状态） */
-  /* Logo 专用：只存在于 Logo 图形标渐变内 */
+  /* Logo 专用。渐变只用于图形标，backdrop 为深底示例背景。 */
   --nx-logo-gradient-start: #7417FF;
   --nx-logo-gradient-end: #FE6702;
-  --nx-gradient-logo: linear-gradient(120deg, #7417FF 25%, #FE6702 100%);
+  --nx-gradient-logo: linear-gradient(120deg, #7417FF 20%, #FE6702 100%);
+  --nx-logo-backdrop: #150226;
   /* ── 2. 色阶（astryx-oklch-v1；stop 0 黑 → 100 白；-dk- 为深色模式色阶） ── */
   /* 奈势紫 · 浅色 */
-  --nx-purple-5: #130732;
-  --nx-purple-10: #220F4D;
-  --nx-purple-15: #301866;
-  --nx-purple-20: #3C237C; /*锚*/
-  --nx-purple-25: #462C8F;
-  --nx-purple-30: #4F38A4;
-  --nx-purple-35: #5743B7;
-  --nx-purple-40: #5F4AD4;
+  --nx-purple-5: #15072C; /*锚*/
+  --nx-purple-10: #1F0D39;
+  --nx-purple-15: #24133C;
+  --nx-purple-20: #2C1B45; /*锚*/
+  --nx-purple-25: #3A2666;
+  --nx-purple-30: #4C3593;
+  --nx-purple-35: #5743B7; /*锚*/
+  --nx-purple-40: #5F4AD4; /*锚*/
   --nx-purple-45: #6857E7; /*锚*/
-  --nx-purple-50: #7366F2;
-  --nx-purple-55: #7E74FA;
-  --nx-purple-60: #8981FF;
-  --nx-purple-65: #9390FF;
-  --nx-purple-70: #A09DFF;
-  --nx-purple-75: #ADACFF;
-  --nx-purple-80: #BBBBFE; /*锚*/
-  --nx-purple-85: #CDCCFE;
-  --nx-purple-90: #E0DFFD;
-  --nx-purple-95: #F1F0FD; /*锚*/
+  --nx-purple-50: #7564F2;
+  --nx-purple-55: #8172F1;
+  --nx-purple-60: #8C7BF7;
+  --nx-purple-65: #9783FC;
+  --nx-purple-70: #A18DFF;
+  --nx-purple-75: #AD99FF;
+  --nx-purple-80: #BAA9FF; /*锚*/
+  --nx-purple-85: #CABEFF;
+  --nx-purple-90: #DCD5FF;
+  --nx-purple-95: #EDE9FF; /*锚*/
   /* 奈势紫 · 深色 */
-  --nx-purple-dk-5: #13092E;
-  --nx-purple-dk-10: #21114B;
-  --nx-purple-dk-15: #301A66;
-  --nx-purple-dk-20: #3C237C; /*锚*/
-  --nx-purple-dk-25: #462D8F;
-  --nx-purple-dk-30: #4E38A3;
-  --nx-purple-dk-35: #5742B8;
-  --nx-purple-dk-40: #5F4AD4;
+  --nx-purple-dk-5: #15072C; /*锚*/
+  --nx-purple-dk-10: #1E0E38;
+  --nx-purple-dk-15: #24143C;
+  --nx-purple-dk-20: #2C1B45; /*锚*/
+  --nx-purple-dk-25: #392766;
+  --nx-purple-dk-30: #4B3593;
+  --nx-purple-dk-35: #5743B7; /*锚*/
+  --nx-purple-dk-40: #5F4AD4; /*锚*/
   --nx-purple-dk-45: #6857E7; /*锚*/
-  --nx-purple-dk-50: #7365F1;
-  --nx-purple-dk-55: #7E73F7;
-  --nx-purple-dk-60: #8982FB;
-  --nx-purple-dk-65: #948FFD;
-  --nx-purple-dk-70: #9F9DFF;
-  --nx-purple-dk-75: #ADACFF;
-  --nx-purple-dk-80: #BBBBFE; /*锚*/
-  --nx-purple-dk-85: #CDCCFE;
-  --nx-purple-dk-90: #E0DFFD;
-  --nx-purple-dk-95: #F1F0FD; /*锚*/
+  --nx-purple-dk-50: #7563F1;
+  --nx-purple-dk-55: #8072EF;
+  --nx-purple-dk-60: #8B7CF3;
+  --nx-purple-dk-65: #9685F5;
+  --nx-purple-dk-70: #A18FF8;
+  --nx-purple-dk-75: #AD9AFC;
+  --nx-purple-dk-80: #BAA9FF; /*锚*/
+  --nx-purple-dk-85: #CABEFF;
+  --nx-purple-dk-90: #DCD5FF;
+  --nx-purple-dk-95: #EDE9FF; /*锚*/
   /* 中性灰 · 浅色 */
   --nx-neutral-5: #111111;
   --nx-neutral-10: #1B1B1B;
@@ -71,15 +76,15 @@
   --nx-neutral-35: #575457;
   --nx-neutral-40: #636166;
   --nx-neutral-45: #6E6E73; /*锚*/
-  --nx-neutral-50: #7B7B80;
+  --nx-neutral-50: #7A7A80;
   --nx-neutral-55: #87878C;
-  --nx-neutral-60: #94949A;
-  --nx-neutral-65: #A2A2A7;
-  --nx-neutral-70: #B0B0B4;
-  --nx-neutral-75: #BDBDC1;
-  --nx-neutral-80: #CCCCCF;
-  --nx-neutral-85: #DADADD;
-  --nx-neutral-90: #E8E8EB;
+  --nx-neutral-60: #939398;
+  --nx-neutral-65: #A0A0A5;
+  --nx-neutral-70: #ADADB1;
+  --nx-neutral-75: #BABABF;
+  --nx-neutral-80: #C8C8CC; /*锚*/
+  --nx-neutral-85: #D7D7DA;
+  --nx-neutral-90: #E7E7EA;
   --nx-neutral-95: #F6F6F8; /*锚*/
   /* 中性灰 · 深色 */
   --nx-neutral-dk-5: #111111;
@@ -93,13 +98,13 @@
   --nx-neutral-dk-45: #6E6E73; /*锚*/
   --nx-neutral-dk-50: #7B7B7F;
   --nx-neutral-dk-55: #87878C;
-  --nx-neutral-dk-60: #949499;
-  --nx-neutral-dk-65: #A1A1A6;
-  --nx-neutral-dk-70: #B0B0B3;
-  --nx-neutral-dk-75: #BDBDC1;
-  --nx-neutral-dk-80: #CBCBCE;
-  --nx-neutral-dk-85: #D9D9DD;
-  --nx-neutral-dk-90: #E7E7EA;
+  --nx-neutral-dk-60: #939398;
+  --nx-neutral-dk-65: #A0A0A5;
+  --nx-neutral-dk-70: #ADADB1;
+  --nx-neutral-dk-75: #BABABE;
+  --nx-neutral-dk-80: #C8C8CC; /*锚*/
+  --nx-neutral-dk-85: #D7D7DA;
+  --nx-neutral-dk-90: #E6E6EA;
   --nx-neutral-dk-95: #F6F6F8; /*锚*/
   /* 珊瑚橙 · 浅色 */
   --nx-coral-5: #2C0000;
@@ -172,13 +177,13 @@
   --nx-color-background-muted: var(--nx-surface); /* 卡片内的次级分区、代码块、输入框静止底 */
   --nx-color-background-inverted: var(--nx-ink); /* 反相块（toast 等） */
   --nx-color-background-error-inverted: var(--nx-danger); /* 反相面上的错误填充（错误 Toast 底）；浅/深都用 #B42318，配 #F6F6F8 字 */
-  --nx-color-background-brand: var(--nx-mist); /* 品牌浅底面板（雾紫；深色下为深紫） */
+  --nx-color-background-brand: var(--nx-mist); /* 品牌浅底面板。深色模式为深紫。 */
   --nx-color-background-emphasized: var(--nx-purple-deep); /* 深紫强调色块：封面、Hero、数据大字块 */
   /* 文字 */
   --nx-color-text-primary: var(--nx-ink); /* 标题、正文 */
-  --nx-color-text-secondary: var(--nx-gray); /* 说明、元信息 */
+  --nx-color-text-secondary: var(--nx-gray); /* 说明与元信息。雾紫表面请选 on-accent-muted。 */
   --nx-color-text-disabled: var(--nx-neutral-65); /* 不可用文字（豁免对比度，须配合其他不可用提示） */
-  --nx-color-text-accent: var(--nx-purple); /* 链接、品牌强调文字 */
+  --nx-color-text-accent: var(--nx-purple); /* 链接与品牌文字。浅色模式下用在白色和浅灰底，雾紫底正文请选 on-accent-muted。 */
   --nx-color-on-dark: var(--nx-white); /* 深色面（深紫块、墨黑块、图片）上的文字 */
   --nx-color-on-light: var(--nx-ink); /* 浅色面（薰衣草、珊瑚橙、白图）上的文字 */
   --nx-color-on-emphasized-secondary: var(--nx-lavender); /* 深紫色块上的副标题/强调字 */
@@ -202,12 +207,12 @@
   --nx-color-accent-muted-hover: var(--nx-purple-90); /* 浅底悬停 */
   /* 强调 */
   --nx-color-highlight: var(--nx-coral); /* 珊瑚橙填充：截止、限时、增长；每版一处 */
-  --nx-color-on-highlight: var(--nx-ink); /* 珊瑚橙上的文字：必须墨黑（白字仅 2.99:1） */
+  --nx-color-on-highlight: var(--nx-ink); /* 珊瑚橙上的文字：必须墨黑（白字仅 2.98:1） */
   --nx-color-highlight-pressed: var(--nx-coral-55);
   /* 危险按钮 */
-  --nx-color-button-danger: var(--nx-coral); /* 破坏性/强调按钮填充：奈势标准珊瑚橙 #FF604A。白字仅 2.99:1，必须配墨黑字（5.06:1）。不改全局 --color-error，以免影响 Toast 与状态色。浅色与深色相同。 */
+  --nx-color-button-danger: var(--nx-coral); /* 破坏性/强调按钮填充：奈势标准珊瑚橙 #FF604A。白字仅 2.98:1，必须配墨黑字（5.06:1）。不改全局 --color-error，以免影响 Toast 与状态色。浅色与深色相同。 */
   --nx-color-on-button-danger: var(--nx-ink); /* 危险按钮上的文字与图标：品牌墨黑 #262626。浅色与深色均 5.06:1。 */
-  --nx-color-button-danger-hover: #FA5B46; /* 危险按钮悬停：沿珊瑚色阶 60→55 加深到 #FA5B46。下一档 coral-55 #EF4F3B 配墨黑仅 4.22:1，不采用；本色配墨黑 4.80:1。浅色与深色相同。 */
+  --nx-color-button-danger-hover: #FA5B46; /* 破坏性按钮悬停色 #FA5B46，与墨黑字对比度 4.79:1。 */
   --nx-color-button-danger-pressed: #F75742; /* 危险按钮按下：沿珊瑚色阶 60→55 再深到 #F75742，配墨黑 4.60:1。浅色与深色相同。 */
   /* 强调 */
   --nx-color-highlight-muted: var(--nx-coral-95); /* 珊瑚橙浅底提示条 */
@@ -227,7 +232,7 @@
   --nx-color-text-warning: var(--nx-warning-40); /* 页面/卡片上的状态文字 */
   --nx-color-icon-warning: var(--nx-warning-40);
   --nx-color-border-warning: var(--nx-warning-40);
-  --nx-color-error: var(--nx-danger); /* error 强填充（危险按钮底）；深色为 #E8705F，配墨黑字 */
+  --nx-color-error: var(--nx-danger); /* 错误状态强填充。破坏性按钮单独使用 button-danger。 */
   --nx-color-on-error: var(--nx-white);
   --nx-color-error-muted: var(--nx-error-95); /* 浅底 */
   --nx-color-on-error-muted: var(--nx-error-30);
@@ -248,7 +253,7 @@
   --nx-color-overlay-pressed: rgba(38, 38, 38, 0.09); /* 按下叠加 */
   --nx-color-tint-hover: var(--nx-ink); /* color-mix 用的悬停基色（Astryx 约定：浅色深、深色浅） */
   --nx-color-tint-brand-hover: rgba(104, 87, 231, 0.08); /* 品牌色悬停叠加（列表项、幽灵按钮） */
-  --nx-color-shadow: rgba(60, 35, 124, 0.10); /* 阴影色（深紫调） */
+  --nx-color-shadow: rgba(44, 27, 69, 0.10); /* 阴影色（深紫调） */
   --nx-color-skeleton: var(--nx-neutral-90); /* 骨架屏 */
   --nx-color-track: var(--nx-neutral-90); /* 进度条/滑轨底 */
   /* 分类色 */
@@ -258,8 +263,8 @@
   --nx-color-border-gray: var(--nx-neutral-80); /* 分类色·灰 = 中性灰 */
   --nx-color-icon-purple: var(--nx-purple); /* 分类色·紫 = 品牌紫 */
   --nx-color-icon-gray: var(--nx-gray); /* 分类色·灰 = 中性灰 */
-  --nx-color-text-purple: var(--nx-purple); /* 分类色·紫 = 品牌紫 */
-  --nx-color-text-gray: var(--nx-gray); /* 分类色·灰 = 中性灰 */
+  --nx-color-text-purple: var(--nx-purple-deep); /* 紫色分类标签上的文字，雾紫底用深紫。 */
+  --nx-color-text-gray: var(--nx-neutral-40); /* 灰色分类标签上的文字，用中性灰 40 档。 */
   /* ── 字体 ── */
   --nx-font-family-body: MiSans, 'PingFang SC', 'Microsoft YaHei', sans-serif; /* 品牌字体 MiSans */
   --nx-font-family-heading: var(--nx-font-family-body);
@@ -267,7 +272,7 @@
   /* ── 字重 ── */
   --nx-font-weight-normal: 400; /* 正文 */
   --nx-font-weight-medium: 500; /* 标签、按钮 */
-  --nx-font-weight-semibold: 600; /* 标题（v1.3 标题默认字重） */
+  --nx-font-weight-semibold: 600; /* 默认标题字重 */
   --nx-font-weight-bold: 700; /* 只用于视频字幕、社媒封面等远看场景 */
   /* ── 字号（16px 基准，≈1.25 比率） ── */
   --nx-font-size-2xs: 0.625rem; /* 10px · 仅英文微标，中文最小 12px */
@@ -387,9 +392,9 @@
   --nx-radius-chat: var(--nx-radius-page); /* 对话气泡容器，同 page */
   --nx-radius-full: 9999px; /* 胶囊：标签、头像、开关 */
   /* ── 阴影（只表达层级；静止卡片用描边） ── */
-  --nx-shadow-low: 0 1px 2px rgba(38, 38, 38, 0.04), 0 2px 8px rgba(60, 35, 124, 0.05); /* 悬停抬起的卡片、吸顶栏 */
-  --nx-shadow-med: 0 2px 4px rgba(38, 38, 38, 0.04), 0 8px 20px rgba(60, 35, 124, 0.07); /* 下拉菜单、气泡、浮动工具条 */
-  --nx-shadow-high: 0 4px 8px rgba(38, 38, 38, 0.05), 0 16px 40px rgba(60, 35, 124, 0.10); /* 弹窗、抽屉（最高层） */
+  --nx-shadow-low: 0 1px 2px rgba(38, 38, 38, 0.04), 0 2px 8px rgba(44, 27, 69, 0.05); /* 悬停抬起的卡片、吸顶栏 */
+  --nx-shadow-med: 0 2px 4px rgba(38, 38, 38, 0.04), 0 8px 20px rgba(44, 27, 69, 0.07); /* 下拉菜单、气泡、浮动工具条 */
+  --nx-shadow-high: 0 4px 8px rgba(38, 38, 38, 0.05), 0 16px 40px rgba(44, 27, 69, 0.10); /* 弹窗、抽屉（最高层） */
   --nx-shadow-inset-hover: inset 0 0 0 2px rgba(38, 38, 38, 0.15); /* 输入框状态环（不是层级阴影） */
   --nx-shadow-inset-selected: inset 0 0 0 2px rgba(104, 87, 231, 0.50); /* 输入框状态环（不是层级阴影） */
   --nx-shadow-inset-success: inset 0 0 0 2px rgba(8, 117, 95, 0.30); /* 输入框状态环（不是层级阴影） */
@@ -415,7 +420,7 @@
   --nx-page-max: 1240px;
   --nx-sidebar: 176px;
   --nx-sidebar-compact: 64px;
-  /* ── v1.2 兼容别名（保留原值，新代码不要再用） ── */
+  /* ── v1.2 兼容别名（保留变量名） ── */
   --nx-line: var(--nx-color-border);
   --nx-line-strong: rgba(0, 0, 0, .14);
   --nx-focus: rgba(104, 87, 231, .3);
@@ -539,7 +544,7 @@
   --nx-color-overlay-hover: rgba(246, 246, 248, 0.06);
   --nx-color-overlay-pressed: rgba(246, 246, 248, 0.10);
   --nx-color-tint-hover: var(--nx-surface);
-  --nx-color-tint-brand-hover: rgba(187, 187, 254, 0.10);
+  --nx-color-tint-brand-hover: rgba(186, 169, 255, 0.10);
   --nx-color-shadow: rgba(0, 0, 0, 0.30);
   --nx-color-skeleton: var(--nx-neutral-dk-25);
   --nx-color-track: var(--nx-neutral-dk-25);
@@ -555,7 +560,7 @@
   --nx-shadow-med: 0 2px 4px rgba(0, 0, 0, 0.35), 0 8px 20px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(246, 246, 248, 0.08);
   --nx-shadow-high: 0 4px 8px rgba(0, 0, 0, 0.45), 0 16px 40px rgba(0, 0, 0, 0.60), inset 0 0 0 1px rgba(246, 246, 248, 0.10);
   --nx-shadow-inset-hover: inset 0 0 0 2px rgba(246, 246, 248, 0.20);
-  --nx-shadow-inset-selected: inset 0 0 0 2px rgba(187, 187, 254, 0.50);
+  --nx-shadow-inset-selected: inset 0 0 0 2px rgba(186, 169, 255, 0.50);
   --nx-shadow-inset-success: inset 0 0 0 2px rgba(110, 189, 166, 0.30);
   --nx-shadow-inset-warning: inset 0 0 0 2px rgba(244, 164, 104, 0.30);
   --nx-shadow-inset-error: inset 0 0 0 2px rgba(247, 134, 118, 0.30);
@@ -624,7 +629,7 @@
     --nx-color-overlay-hover: rgba(246, 246, 248, 0.06);
     --nx-color-overlay-pressed: rgba(246, 246, 248, 0.10);
     --nx-color-tint-hover: var(--nx-surface);
-    --nx-color-tint-brand-hover: rgba(187, 187, 254, 0.10);
+    --nx-color-tint-brand-hover: rgba(186, 169, 255, 0.10);
     --nx-color-shadow: rgba(0, 0, 0, 0.30);
     --nx-color-skeleton: var(--nx-neutral-dk-25);
     --nx-color-track: var(--nx-neutral-dk-25);
@@ -640,7 +645,7 @@
     --nx-shadow-med: 0 2px 4px rgba(0, 0, 0, 0.35), 0 8px 20px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(246, 246, 248, 0.08);
     --nx-shadow-high: 0 4px 8px rgba(0, 0, 0, 0.45), 0 16px 40px rgba(0, 0, 0, 0.60), inset 0 0 0 1px rgba(246, 246, 248, 0.10);
     --nx-shadow-inset-hover: inset 0 0 0 2px rgba(246, 246, 248, 0.20);
-    --nx-shadow-inset-selected: inset 0 0 0 2px rgba(187, 187, 254, 0.50);
+    --nx-shadow-inset-selected: inset 0 0 0 2px rgba(186, 169, 255, 0.50);
     --nx-shadow-inset-success: inset 0 0 0 2px rgba(110, 189, 166, 0.30);
     --nx-shadow-inset-warning: inset 0 0 0 2px rgba(244, 164, 104, 0.30);
     --nx-shadow-inset-error: inset 0 0 0 2px rgba(247, 134, 118, 0.30);
@@ -710,7 +715,7 @@
   --nx-color-overlay-pressed: rgba(38, 38, 38, 0.09);
   --nx-color-tint-hover: var(--nx-ink);
   --nx-color-tint-brand-hover: rgba(104, 87, 231, 0.08);
-  --nx-color-shadow: rgba(60, 35, 124, 0.10);
+  --nx-color-shadow: rgba(44, 27, 69, 0.10);
   --nx-color-skeleton: var(--nx-neutral-90);
   --nx-color-track: var(--nx-neutral-90);
   --nx-color-background-purple: var(--nx-mist);
@@ -719,11 +724,11 @@
   --nx-color-border-gray: var(--nx-neutral-80);
   --nx-color-icon-purple: var(--nx-purple);
   --nx-color-icon-gray: var(--nx-gray);
-  --nx-color-text-purple: var(--nx-purple);
-  --nx-color-text-gray: var(--nx-gray);
-  --nx-shadow-low: 0 1px 2px rgba(38, 38, 38, 0.04), 0 2px 8px rgba(60, 35, 124, 0.05);
-  --nx-shadow-med: 0 2px 4px rgba(38, 38, 38, 0.04), 0 8px 20px rgba(60, 35, 124, 0.07);
-  --nx-shadow-high: 0 4px 8px rgba(38, 38, 38, 0.05), 0 16px 40px rgba(60, 35, 124, 0.10);
+  --nx-color-text-purple: var(--nx-purple-deep);
+  --nx-color-text-gray: var(--nx-neutral-40);
+  --nx-shadow-low: 0 1px 2px rgba(38, 38, 38, 0.04), 0 2px 8px rgba(44, 27, 69, 0.05);
+  --nx-shadow-med: 0 2px 4px rgba(38, 38, 38, 0.04), 0 8px 20px rgba(44, 27, 69, 0.07);
+  --nx-shadow-high: 0 4px 8px rgba(38, 38, 38, 0.05), 0 16px 40px rgba(44, 27, 69, 0.10);
   --nx-shadow-inset-hover: inset 0 0 0 2px rgba(38, 38, 38, 0.15);
   --nx-shadow-inset-selected: inset 0 0 0 2px rgba(104, 87, 231, 0.50);
   --nx-shadow-inset-success: inset 0 0 0 2px rgba(8, 117, 95, 0.30);
