@@ -72,10 +72,11 @@ description: 奈势AI（NexAI）品牌规范执行包。凡是为奈势AI / NexA
 
 ### 小奈 IP v2.9
 
-- 开始前阅读 [小奈使用规范](references/06-mascot.md)。线上入口 https://brand.nexai.link/mascot.html 。图库共 113 项。
+- 开始前阅读 [小奈使用规范](references/06-mascot.md)。线上入口 https://brand.nexai.link/mascot.html 。图库共 115 项。
 - 3D 主造型是眨眼比耶、怀抱银色平板的小奈。保留三阶珊瑚橙角、白色圆鬃、上翘短尾、紫色卫衣、仅左袖淡紫 12 方块标和完整单蹄。不得镜像、拉伸、重画、换色、裁角、加耳机或悬浮四角星。
-- 3D 与平面动作同号。00 主造型、01 编程、02 灵感、03 白板、04 分享、05 侧耳倾听、06 抱心鼓励、07 预审、08 庆祝。3D 用 `poses/` 的官方 PNG。头像直接用 `avatar/`，不裁全身图。
-- 平面版使用 `assets/mascot/flat-svg/xiaonai-v2.9-*.svg` 或 `flat-poses-png/` 下同名 4096 像素透明 PNG。等比完整放置。左袖标为统一的十二格图形 `#B9A8FF`，图层 `left-sleeve-badge`。不镜像、不二次描摹、不另贴标。三视图、头像及表情沿用 v2.6。
+- 3D 与平面动作同号。00 主造型、01 编程、02 灵感、03 白板、04 分享、05 侧耳倾听、06 抱心鼓励、07 预审、08 庆祝。3D 用 `poses/` 的官方 PNG。3D 头像用 `avatar/`。
+- 平面版使用 `assets/mascot/flat-svg/xiaonai-v2.9-*.svg` 或 `flat-poses-png/` 下同名 4096 像素透明 PNG。等比完整放置。左袖标为统一的十二格图形 `#B9A8FF`，图层 `left-sleeve-badge`。不镜像、不二次描摹、不另贴标。三视图和表情沿用 v2.6。
+- 头像统一用 00 号主造型，轻歪头、眨眼比耶、左臂抱平板。平面头像、助教徽章和两款单色标请取 `assets/mascot/flat-svg/avatars/` 对应 SVG，或 `assets/mascot/flat-avatars-png/` 的 400、1024、4096 像素 PNG。使用专用文件，不从全身图自行裁切，不再用正面双手插袋版。
 - 文字、小奈和 Logo 各自留出空间。与文字间距至少一个图形标高，与 Logo 间距至少 2X，小奈高度至少为 Logo 的 3 倍。紫色或珊瑚橙底用独立白色或雾紫卡片承托。
 - 产品内称「小奈同学」。用平实的伙伴语气给出下一步，关键操作先确认。不得暗示认证或收益担保。严肃场景不用表情包。
 
@@ -133,7 +134,7 @@ description: 奈势AI（NexAI）品牌规范执行包。凡是为奈势AI / NexA
 
 - `assets/logo/svg/`：`nexai-logo-horizontal-{color,reverse,white,black}.svg`、`nexai-logo-vertical-*.svg`、`nexai-mark-{color,white,black}.svg`
 - `assets/logo/png/`：同上 PNG（600/1200w，图形标 256/512w；2400w / 1024w 大图在官网下载页的素材包里）
-- `assets/mascot/` 包含标准图、avatar/ 头像、turnaround/ 三视图、poses/ 9 个 4096 像素 3D 透明 PNG、flat-svg/ 29 个 SVG、flat-poses-png/ 9 个平面 4K 透明 PNG、expressions/ 与 expressions-flat/ 各 12 枚带字和无字表情、posters/ 8 张海报预览。animated/ 仅为历史资料。
+- `assets/mascot/` 包含标准图、avatar/ 头像、turnaround/ 三视图、poses/ 9 个 4096 像素 3D 透明 PNG、flat-svg/ 31 个 SVG、flat-avatars-png/ 7 款头像与标识（各 3 档尺寸）、flat-poses-png/ 9 个平面 4K 透明 PNG、expressions/ 与 expressions-flat/ 各 12 枚带字和无字表情、posters/ 8 张海报预览。animated/ 仅为历史资料。
 - 需要 3D 修订图和海报源文件时，下载 https://brand.nexai.link/downloads/xiaonai-v2.9.zip 。
 
 - `assets/tokens/tokens.css`、`tokens.json`：当前规范（v1.3.2）；同目录另有 `tokens-v1.3.2.*` 与归档 `tokens-v1.2.*`

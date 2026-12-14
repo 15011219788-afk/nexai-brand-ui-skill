@@ -21,13 +21,16 @@
 
 ## 2. 三视图、头像与单色标
 
-三视图、头像、单色标和表情沿用 v2.6，仅用于各自用途。全身动作、头身比例及平面左袖标以 v2.9 动作原件为准。头像使用专有文件，保留完整犄角与双耳。下列路径相对 `assets/mascot/`。
+三视图和表情沿用 v2.6。平面头像与 3D 版共用 00 号主造型，轻歪头、眨眼比耶、左臂抱平板。使用对应的专用头像，等比放置，保留完整犄角与双耳。下列路径相对 `assets/mascot/`。
 
 - 标准 3D 形象在 `xiaonai-standard@{500,1000}h.{png,webp}`。
 - 三视图在 `turnaround/xiaonai-v2.6-turnaround-3view.png` 和 `turnaround/xiaonai-v2.6-flat-turnaround-3view.png`。
 - 3D 头像在 `avatar/xiaonai-avatar-{circle,square}-{lavender,white}@{400,1024}.png`。
-- 平面头像在 `flat-svg/xiaonai-v2.6-avatar-{mist,white}.svg`。深紫徽章 `xiaonai-v2.6-app-icon-deep.svg` 仅用于小奈功能入口。产品主图标用奈势AI 官方标志。
-- 单色印刷或反白使用 `flat-svg/xiaonai-v2.6-mono-{black,white}.svg`。
+- 平面圆形与方形头像位于 `flat-svg/avatars/xiaonai-v2.9-avatar-{circle,square}-{mist,white}.svg`。雾紫或白底，圆形外侧透明。平台自动裁圆时，请上传方形版。四款头像的角色比例和位置一致。
+- 同一目录的 `xiaonai-v2.9-app-icon-deep.svg` 用于小奈功能入口，产品主图标仍用奈势AI 官方标志。`xiaonai-v2.9-mono-{black,white}.svg` 保留眨眼表情和比耶手势，分别适用于浅、深色背景的单色印刷。
+- 七款平面文件的 PNG 位于 `flat-avatars-png/`，使用同名加 `@400`、`@1024` 或 `@4096` 后缀。整图等比使用，不再使用正面双手插袋的头像。
+
+[头像对照图](avatar-pairs.webp) · [下载标准头像包](https://brand.nexai.link/downloads/xiaonai-avatars-v2.9.zip)
 
 ## 3. 九个动作与适用场景
 
@@ -53,7 +56,7 @@
 - 00 沿用原有矢量轮廓，01 至 08 依照确认的 PNG 分色、拟合贝塞尔曲线。保留 `viewBox="0 0 1254 1254"` 和 `preserveAspectRatio="xMidYMid meet"`。布局时锁定宽高比，使用 `object-fit: contain`。保留画布留白、头身比、五官和道具。禁止横向拉伸、二次描摹、镜像或单独放大头部。
 - 九个 `left-sleeve-badge` 图层共用奈势AI 官方图形标的十二格路径与淡紫 `#B9A8FF`。角度和大小一致，只有位置随左臂移动。使用整张原件。不要手绘、另贴、移位、转到右臂或对衣服整体换色。3D 版保留原材质的淡紫刺绣。
 - 平面版描边 `#1D191E`、白色 `#FFFFFF`、卫衣 `#6857E7`、犄角 `#FF604A`、腮红与耳内 `#FFB5BE`、蹄尖 `#D6D3E8`。道具沿用原图颜色。上述专色只适用于小奈插画。
-- `flat-overview.webp` 用于选图，`flat-badges.webp` 用于核对左袖。平面库共 29 个 SVG，含 9 个当前动作、3 个参考视图、5 个头像及单色标、12 个 `flat-svg/expressions/` 表情原件。
+- `flat-overview.webp` 用于选图，`flat-badges.webp` 用于核对左袖。平面库共 31 个 SVG，含 9 个当前动作、3 个参考视图、4 个头像、1 个助教徽章、2 个单色标、12 个 `flat-svg/expressions/` 表情原件。
 
 ## 5. 表情包
 
