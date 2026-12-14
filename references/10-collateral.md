@@ -6,7 +6,7 @@ Logo 放左上或居中，保留官网 nexai.link，使命与口号按 [品牌�
 
 - 名片[正面](https://brand.nexai.link/assets/brand-v3/studio/index.html#card-front)用白底彩色横版 Logo，姓名和职位优先。其余区域排电话、邮箱和官网。[背面](https://brand.nexai.link/assets/brand-v3/studio/index.html#card-back)可用夜紫底反白 Logo、口号和官网。若选择深紫底，用全白 Logo。
 - 宣传单页以一个明确结论开头，背面保留三个要点与一个行动入口。海报按 Logo、标题、说明、角色、官网分区。[品牌主视觉](https://brand.nexai.link/assets/brand-v3/studio/index.html#signature)用夜紫底和五道横向色带。新增色彩角色与相对厚度为建议，按 [图形延展](05-graphics.md) 执行。
-- 小奈用当前九个动作原件。介绍品牌用 00 眨眼比耶，工作坊用 03 白板，作品分享用 04 纸飞机。插图与周边优先 SVG。印前检查左袖标、角尖和道具，保留原稿头身比。
+- 小奈用当前九个动作原件。介绍品牌用 00 眨眼比耶，工作坊用 03 白板，作品分享用 04 纸飞机。插图与周边优先展示 3D 小奈。工艺需要矢量文件时，再选同编号平面原件。印前检查完整轮廓与道具，保留原稿头身比。
 
 ## 印刷规格建议
 
@@ -17,7 +17,7 @@ Logo 放左上或居中，保留官网 nexai.link，使命与口号按 [品牌�
 | 海报 | 2∶3，常用 60 × 90 cm，出血 3 mm | 标题参考字高为宽度的 8%，时间地点放在无遮挡的信息区 |
 | 画册 | A4 竖版，封面 250 g/m²，内页 157 g/m² | 封面可用雾紫，放 Logo、使命和小奈。内页建议十二栏 |
 | [文件夹](https://brand.nexai.link/assets/brand-v3/studio/index.html#folder) | 正面 220 × 310 mm，出血 3 mm | 背脊、折口、内袋按刀模另设 |
-| [笔记本](https://brand.nexai.link/assets/brand-v3/studio/index.html#notebook) | 148 × 210 mm，出血 3 mm | 左侧留装订位，优先使用平面小奈 |
+| [笔记本](https://brand.nexai.link/assets/brand-v3/studio/index.html#notebook) | 148 × 210 mm，出血 3 mm | 左侧留装订位，优先展示 3D 小奈 |
 | [信封](https://brand.nexai.link/assets/brand-v3/studio/index.html#envelope) | 220 × 110 mm，出血 3 mm | 右上预留邮资区域，确认窗口和封口 |
 | 二维码 | 建议至少 25 × 25 mm | 白底黑码，留完整静区，四周空白不小于 2 mm。中心标志不超过码宽 20%，实物扫码复核 |
 

@@ -5,7 +5,7 @@ description: 奈势AI（NexAI）品牌规范执行包。凡是为奈势AI / NexA
 
 # 奈势AI 品牌规范（naishi-brand · v3.0 / 小奈 IP v2.9）
 
-以 2026-12-14 的 `奈势AI-logo.svg` 为当前品牌色与横标来源。使用 [品牌站](https://brand.nexai.link/) 和本仓库的官方文件。产品语义令牌版本为 1.4.0。小奈 IP 2.9 沿用已定稿造型。
+以 2026-12-14 的 `奈势AI-logo.svg` 为当前品牌色与横标来源。使用 [品牌站](https://brand.nexai.link/) 和本仓库的官方文件。产品语义令牌版本为 1.4.0。小奈 IP 2.9 沿用已定稿造型。所有场景优先展示 3D 小奈，平面版保留为备选。
 
 ## 0. 固定信息（原文照用，不改写）
 
@@ -34,7 +34,7 @@ description: 奈势AI（NexAI）品牌规范执行包。凡是为奈势AI / NexA
 |---|---|---|
 | 品牌介绍、标志 | [01](references/01-foundation.md) / [02](references/02-logo.md) | `assets/logo/svg/` 原件，`assets/logo/png/` 位图 |
 | 色彩、字体、摄影 | [03](references/03-color.md) / [04](references/04-typography.md) / [05](references/05-graphics.md) | `assets/color/` 色板；品牌图库的历史物料仅供版式参考 |
-| 小奈动作、头像及周边 | [06](references/06-mascot.md) | `assets/mascot/` 的 00–08、头像和两套 12 枚表情 |
+| 小奈动作、头像及周边 | [06](references/06-mascot.md) | `assets/mascot/` 的 00–08、头像与静态表情，以及 [24 款循环动图](https://brand.nexai.link/downloads/xiaonai-motion-v3.zip) |
 | 网页、App、小程序 | [07](references/07-digital-product.md) / [14](references/14-tokens-v1.4.md) / [产品细则](references/spec-v1.4.md) | [可交互示例](https://brand.nexai.link/assets/brand-v3/product/index.html) 与 `assets/tokens/tokens.css` |
 | 社媒与视频 | [08](references/08-social-media.md) | `assets/social/` 的 HTML 模板和 [改字工具](https://brand.nexai.link/assets/brand-v3/studio/index.html) |
 | PPT 与数据图表 | [09](references/09-ppt.md) | `assets/office/nexai-presentation.potx`，2 套母版，11 种版式 |
@@ -51,10 +51,12 @@ description: 奈势AI（NexAI）品牌规范执行包。凡是为奈势AI / NexA
 - 中英文和数字统一用 MiSans，网页标题 600。印刷先打样，供外部阅读的文稿与演示导出 PDF 后逐页核对。
 ### 小奈 IP v2.9
 
+- 选用动作、头像、表情、海报、社媒、演示、印刷和产品示例时，均先展示 3D 版。需要平面风格或矢量工艺时，改用同编号的平面原件。并排比较时，3D 在左或在上。
 - 开始前阅读 [小奈使用规范](references/06-mascot.md)。线上入口 https://brand.nexai.link/mascot.html 。图库共 141 项，历史作品仅供参考。
 - 3D 主造型是眨眼比耶、怀抱银色平板的小奈。保留三阶珊瑚橙角、白色圆鬃、上翘短尾、紫色卫衣、仅左袖淡紫 12 方块标和完整单蹄。不得镜像、拉伸、重画、换色、裁角、加耳机或悬浮四角星。
 - 3D 与平面动作同号。00 主造型、01 编程、02 灵感、03 白板、04 分享、05 侧耳倾听、06 抱心鼓励、07 预审、08 庆祝。3D 用 `poses/` 的官方 PNG。3D 头像用 `avatar/`。
-- 平面版使用 `assets/mascot/flat-svg/xiaonai-v2.9-*.svg` 或 `flat-poses-png/` 下同名 4096 像素透明 PNG。等比完整放置。左袖标为统一的十二格图形 `#B9A8FF`，图层 `left-sleeve-badge`。不镜像、不二次描摹、不另贴标。三视图和表情沿用 v2.6 的造型，表情配字和头像背景按品牌规范 3.0 更新。
+- 平面版使用 `assets/mascot/flat-svg/xiaonai-v2.9-*.svg` 或 `flat-poses-png/` 下同名 4096 像素透明 PNG。等比完整放置。保留角色原有标识，不镜像、不另贴标。三视图和表情沿用 v2.6 的造型，表情配字和头像背景按品牌规范 3.0 更新。
+- 24 款循环表情包含 12 款 3D 和 12 款平面表情。默认展示 3D 版。GIF 带字版 320 × 375、无字版 320 × 320。透明动画 WebP 带字版 512 × 600、无字版 512 × 512。保留静态 PNG 和平面 SVG 原件。[预览动态表情](https://brand.nexai.link/mascot.html#stickers) · [下载动图包](https://brand.nexai.link/downloads/xiaonai-motion-v3.zip)
 - 头像统一用 00 号主造型，轻歪头、眨眼比耶、左臂抱平板。平面头像、助教徽章和两款单色标请取 `assets/mascot/flat-svg/avatars/` 对应 SVG，或 `assets/mascot/flat-avatars-png/` 的 400、1024、4096 像素 PNG。使用专用文件，不从全身图自行裁切，不再用正面双手插袋版。
 - 文字、小奈和 Logo 各自留出空间。与文字间距至少一个图形标高，与 Logo 间距至少 2X，小奈高度至少为 Logo 的 3 倍。通常在饱和色上用浅色承托。新版夜紫主视觉可按样稿使用五道色带。
 - 产品内称「小奈同学」。用平实的伙伴语气给出下一步，关键操作先确认。不得暗示认证或收益担保。严肃场景不用表情包。
